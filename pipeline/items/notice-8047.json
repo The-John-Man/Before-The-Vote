@@ -1,0 +1,145 @@
+{
+  "id": "notice-8047",
+  "source": "opendata",
+  "notice_id": "8047",
+  "notice_date": "2026-11-20",
+  "title_plain": "Proposed high-rise towers with daycare at 60 Overlea Blvd",
+  "title_official": "Notice of Application - Under the Planning Act - 60 Overlea Boulevard",
+  "topic": "Planning",
+  "ward": {
+    "code": "15",
+    "name": "Don Valley West"
+  },
+  "place": {
+    "label": "60 Overlea Boulevard",
+    "lat": 43.707726874,
+    "lon": -79.344505657,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8038",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-11-21, every quote checked word for word",
+  "application_numbers": [
+    "26 253544 NNY 15 OZ"
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8047",
+      "title": "Notice of Application - Under the Planning Act - 60 Overlea Boulevard",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8038",
+      "snapshot": "snapshots/notice-8047.txt",
+      "retrieved": "2026-11-21"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-11-20",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby",
+        "rent"
+      ],
+      "text": "The city has received an application to build two 50-storey residential towers with a shared 12-storey base at 60 Overlea Boulevard.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to amend the Official Plan to Mixed Use Areas and Zoning By-law 569-2013 to apply the CR (Commercial Residential) zone to allow for two 50-storey residential towers on a shared 12-storey podium at 60 Overlea Boulevard."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby",
+        "business"
+      ],
+      "text": "The proposal includes 1,261 homes, shops, and a daycare on the ground floor.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to provide 1,261 residential dwelling units, commercial space and a daycare at grade."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "drive"
+      ],
+      "text": "The plan includes two underground parking levels with 238 spaces.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Two levels of below grade parking are proposed for a total of 238 parking spaces."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c4",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The proposal needs changes to the city's Official Plan and zoning rules to allow taller buildings at this location.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to amend the Official Plan to Mixed Use Areas and Zoning By-law 569-2013 to apply the CR (Commercial Residential) zone to allow for two 50-storey residential towers on a shared 12-storey podium at 60 Overlea Boulevard."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "When construction might start if approved",
+    "How many affordable units are included",
+    "What changes to traffic patterns are expected",
+    "When the public can give input",
+    "What the daycare capacity will be"
+  ],
+  "notice_excerpt": "The application proposes to amend the Official Plan to Mixed Use Areas and Zoning By-law 569-2013 to apply the CR (Commercial Residential) zone to allow for two 50-storey residential towers on a shared 12-storey podium at 60 Overlea Boulevard.",
+  "updates": [
+    {
+      "date": "2026-11-21",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 4 of 4 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-11-21"
+}
