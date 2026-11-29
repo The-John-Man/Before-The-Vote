@@ -2,28 +2,4 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Before the Vote//CIVIC Hack 2026//EN
 X-WR-CALNAME:Before the Vote: dates to have your say
-BEGIN:VEVENT
-UID:notice-8007@before-the-vote
-DTSTAMP:20261121T164534Z
-DTSTART:20261124T160000Z
-DTEND:20261124T170000Z
-SUMMARY:Deadline to comment: Meeting about plan to replace rental units with a tall building
-DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=7998
-END:VEVENT
-BEGIN:VEVENT
-UID:notice-8022@before-the-vote
-DTSTAMP:20261121T164534Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Deadline to comment: Proposal to allow athletic facility construction
-DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8014
-END:VEVENT
-BEGIN:VEVENT
-UID:notice-8023@before-the-vote
-DTSTAMP:20261121T164534Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Deadline to comment: Proposal to allow 11-storey building on Ellesmere Road
-DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8015
-END:VEVENT
 END:VCALENDAR

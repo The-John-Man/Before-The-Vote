@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T16:45:34+00:00",
+  "generated_at": "2026-11-29T17:45:39+00:00",
   "municipality": {
     "name": "City of Toronto",
     "short": "Toronto",
@@ -2923,6 +2923,447 @@
         }
       ],
       "ai_drafted_on": "2026-11-21",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8064",
+      "source": "opendata",
+      "notice_id": "8064",
+      "notice_date": "2026-11-27",
+      "title_plain": "Proposed 11-storey rental building with affordable units",
+      "title_official": "Notice of Application - Under the Planning Act - 464-468 Winona Drive",
+      "topic": "Planning",
+      "ward": {
+        "code": "12",
+        "name": "Toronto-St. Paul's"
+      },
+      "place": {
+        "label": "464 Winona Drive",
+        "lat": 43.689283155,
+        "lon": -79.435763798,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8056",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-11-29, every quote checked word for word",
+      "application_numbers": [
+        "26 260338 STE 12 OZ"
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8064",
+          "title": "Notice of Application - Under the Planning Act - 464-468 Winona Drive",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8056",
+          "snapshot": "snapshots/notice-8064.txt",
+          "retrieved": "2026-11-29"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-11-27",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "rent",
+            "nearby"
+          ],
+          "text": "A developer has applied to build an 11-storey rental building with 200 units, including 60 affordable units, at 464-468 Winona Drive.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The application proposes to amend the Official Plan and Zoning By-law 569-2013 to permit an 11-storey purpose-built rental building including 200 dwelling units, of which 60 are to be affordable units.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The proposal requires changes to the Official Plan and Zoning By-law.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The application proposes to amend the Official Plan and Zoning By-law 569-2013",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The application is in the early stages, and residents can request updates from the City Clerk.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to receive notice regarding the progression of any of the proposed applications above, which include Official Plan amendment, proposed Draft Plan of Subdivision, Draft Plan of Common Elements Condominium, Vacant Land Condominium Application and/or proposed Zoning By-law amendment, you may make a request to the City Clerk, to the attention of the Registrar Secretariat, at the address or email noted above.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "When the proposal will be reviewed by the Toronto and East York Community Council",
+        "What the exact definition of 'affordable units' is in this proposal",
+        "How the proposal might affect traffic or parking in the area",
+        "What the timeline for construction might be if approved",
+        "What the exact changes to the Official Plan and Zoning By-law would be"
+      ],
+      "notice_excerpt": "The application proposes to amend the Official Plan and Zoning By-law 569-2013 to permit an 11-storey purpose-built rental building including 200 dwelling units, of which 60 are to be affordable units.",
+      "updates": [
+        {
+          "date": "2026-11-29",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-11-29",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8065",
+      "source": "opendata",
+      "notice_id": "8065",
+      "notice_date": "2026-11-27",
+      "title_plain": "Proposed tall building and zoning changes",
+      "title_official": "Notice of Application - Under the Planning Act - 3252 Sheppard Avenue East",
+      "topic": "Planning",
+      "ward": {
+        "code": "22",
+        "name": "Scarborough-Agincourt"
+      },
+      "place": {
+        "label": "3252 Sheppard Avenue East",
+        "lat": 43.778493737,
+        "lon": -79.311929857,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8057",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-11-29, every quote checked word for word",
+      "application_numbers": [
+        "26 241156 ESC 22 OZ"
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8065",
+          "title": "Notice of Application - Under the Planning Act - 3252 Sheppard Avenue East",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8057",
+          "snapshot": "snapshots/notice-8065.txt",
+          "retrieved": "2026-11-29"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-11-27",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The City has received an application to amend the Official Plan and Zoning By-law to allow a 37-storey tower and a 10-storey building at 3252 Sheppard Avenue East.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "amend the Official Plan to permit a tall building",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "allow for a 37-storey tower and an adjoining 10-storey building",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [],
+          "text": "The application proposes to change the zoning from the former City of Scarborough Sullivan Community By-law 10717 to Zoning By-law 569-2013.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "amend the Zoning By-law by bringing the subject site from the former City of Scarborough Sullivan Community By-law 10717 to Zoning By-law 569-2013",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The proposed changes include applying the new Commercial Residential (CR) zone and other site-specific regulations.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "applying the new Commercial Residential (CR) zone and other site-specific regulations",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What the timeline is for the application process",
+        "How the proposed changes will impact traffic or parking in the area",
+        "Whether there will be public consultations or meetings about the proposal"
+      ],
+      "notice_excerpt": "Background information and materials regarding the above-listed proposals are available at www.toronto.ca/city-government/planning-development/application-information-centre/ .",
+      "updates": [
+        {
+          "date": "2026-11-29",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-11-29",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8066",
+      "source": "opendata",
+      "notice_id": "8066",
+      "notice_date": "2026-11-27",
+      "title_plain": "Proposed 50-storey building on Yonge Street",
+      "title_official": "Notice of Application - Under the Planning Act - 4632-4648 Yonge Street and 16-18 Cameron Avenue",
+      "topic": "Planning",
+      "ward": {
+        "code": "18",
+        "name": "Willowdale"
+      },
+      "place": {
+        "label": "4632 Yonge Street",
+        "lat": 43.757402603,
+        "lon": -79.410292209,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8058",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-11-29, every quote checked word for word",
+      "application_numbers": [
+        "26 246327 NNY 18 OZ"
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8066",
+          "title": "Notice of Application - Under the Planning Act - 4632-4648 Yonge Street and 16-18 Cameron Avenue",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8058",
+          "snapshot": "snapshots/notice-8066.txt",
+          "retrieved": "2026-11-29"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-11-27",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby",
+            "rent",
+            "drive"
+          ],
+          "text": "The City has received an application to build a 50-storey mixed-use building with commercial space, 569 homes, 114 parking spots, and 385 bike parking spots.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "amend the Official Plan and Zoning By-law 569-2013 to permit a 50-storey mixed-use building with commercial uses at grade, 569 residential units, 114 vehicular parking spaces and 385 bicycle parking spaces",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "business"
+          ],
+          "text": "The application proposes changes to the Official Plan and Zoning By-law to allow the building.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "amend the Official Plan and Zoning By-law 569-2013",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The proposed building would be located at 4632-4648 Yonge Street and 16-18 Cameron Avenue.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "4632-4648 Yonge Street and 16-18 Cameron Avenue",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "When construction might start if approved",
+        "How the building will affect nearby traffic or parking",
+        "What the commercial spaces will be used for"
+      ],
+      "notice_excerpt": "The application proposes to amend the Official Plan and Zoning By-law 569-2013 to permit a",
+      "updates": [
+        {
+          "date": "2026-11-29",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-11-29",
       "facts_only": false
     }
   ]

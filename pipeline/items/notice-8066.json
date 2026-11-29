@@ -1,0 +1,127 @@
+{
+  "id": "notice-8066",
+  "source": "opendata",
+  "notice_id": "8066",
+  "notice_date": "2026-11-27",
+  "title_plain": "Proposed 50-storey building on Yonge Street",
+  "title_official": "Notice of Application - Under the Planning Act - 4632-4648 Yonge Street and 16-18 Cameron Avenue",
+  "topic": "Planning",
+  "ward": {
+    "code": "18",
+    "name": "Willowdale"
+  },
+  "place": {
+    "label": "4632 Yonge Street",
+    "lat": 43.757402603,
+    "lon": -79.410292209,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8058",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-11-29, every quote checked word for word",
+  "application_numbers": [
+    "26 246327 NNY 18 OZ"
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8066",
+      "title": "Notice of Application - Under the Planning Act - 4632-4648 Yonge Street and 16-18 Cameron Avenue",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8058",
+      "snapshot": "snapshots/notice-8066.txt",
+      "retrieved": "2026-11-29"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-11-27",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby",
+        "rent",
+        "drive"
+      ],
+      "text": "The City has received an application to build a 50-storey mixed-use building with commercial space, 569 homes, 114 parking spots, and 385 bike parking spots.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "amend the Official Plan and Zoning By-law 569-2013 to permit a 50-storey mixed-use building with commercial uses at grade, 569 residential units, 114 vehicular parking spaces and 385 bicycle parking spaces"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [
+        "business"
+      ],
+      "text": "The application proposes changes to the Official Plan and Zoning By-law to allow the building.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "amend the Official Plan and Zoning By-law 569-2013"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": null,
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The proposed building would be located at 4632-4648 Yonge Street and 16-18 Cameron Avenue.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "4632-4648 Yonge Street and 16-18 Cameron Avenue"
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "When construction might start if approved",
+    "How the building will affect nearby traffic or parking",
+    "What the commercial spaces will be used for"
+  ],
+  "notice_excerpt": "The application proposes to amend the Official Plan and Zoning By-law 569-2013 to permit a",
+  "updates": [
+    {
+      "date": "2026-11-29",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-11-29"
+}
