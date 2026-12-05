@@ -1,0 +1,121 @@
+{
+  "id": "notice-8083",
+  "source": "opendata",
+  "notice_id": "8083",
+  "notice_date": "2026-12-04",
+  "title_plain": "Proposal for a 29-storey building on Bloor Street West",
+  "title_official": "Notice of Application - Under the Planning Act - 3005 Bloor Street West",
+  "topic": "Planning",
+  "ward": {
+    "code": "03",
+    "name": "Etobicoke-Lakeshore"
+  },
+  "place": {
+    "label": "3005 Bloor Street West",
+    "lat": 43.647235756,
+    "lon": -79.510597221,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8075",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-05, every quote checked word for word",
+  "application_numbers": [
+    "26 260791 WET 03 OZ"
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8083",
+      "title": "Notice of Application - Under the Planning Act - 3005 Bloor Street West",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8075",
+      "snapshot": "snapshots/notice-8083.txt",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-04",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The City has received an application to allow a 29-storey, mixed-use building at 3005 Bloor Street West.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to amend the Official Plan and Zoning By-law to permit a 29-storey, mixed-use building."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [],
+      "text": "The application seeks to change the Official Plan and Zoning By-law.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to amend the Official Plan and Zoning By-law"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The proposal is for a 29-storey, mixed-use building.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "to permit a 29-storey, mixed-use building"
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What the exact mix of uses in the building will be",
+    "When construction might start if approved",
+    "How the building will affect traffic or parking in the area"
+  ],
+  "notice_excerpt": "The application proposes to amend the Official Plan and Zoning By-law to permit a 29-storey, mixed-use building.",
+  "updates": [
+    {
+      "date": "2026-12-05",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-05"
+}

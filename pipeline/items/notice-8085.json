@@ -1,0 +1,126 @@
+{
+  "id": "notice-8085",
+  "source": "opendata",
+  "notice_id": "8085",
+  "notice_date": "2026-12-04",
+  "title_plain": "Townhouses proposed for 88 Horsham Avenue",
+  "title_official": "Notice of Application - Under the Planning Act - 88 Horsham Avenue",
+  "topic": "Planning",
+  "ward": {
+    "code": "18",
+    "name": "Willowdale"
+  },
+  "place": {
+    "label": "88 Horsham Avenue",
+    "lat": 43.7738841588,
+    "lon": -79.4188215608,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8077",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-05, every quote checked word for word",
+  "application_numbers": [
+    "26 217228 NNY 18 OZ"
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8085",
+      "title": "Notice of Application - Under the Planning Act - 88 Horsham Avenue",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8077",
+      "snapshot": "snapshots/notice-8085.txt",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-04",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The city has received an application to allow six townhouses at 88 Horsham Avenue.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to amend Zoning By-law 569-2013 to permit the redevelopment of the property for six townhouse dwellings."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The application needs a zoning change because the current rules do not allow townhouses on this property.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to amend Zoning By-law 569-2013 to permit the redevelopment of the property for six townhouse dwellings."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The zoning bylaw would be changed to allow townhouses if the application is approved.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to amend Zoning By-law 569-2013 to permit the redevelopment of the property for six townhouse dwellings."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "When the decision will be made",
+    "What the townhouses will look like",
+    "How this will affect parking in the area",
+    "If there will be a community meeting about the proposal"
+  ],
+  "notice_excerpt": "The application proposes to amend Zoning By-law 569-2013 to permit the redevelopment of the property for six townhouse dwellings.",
+  "updates": [
+    {
+      "date": "2026-12-05",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-05"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "notice-8084",
+  "source": "opendata",
+  "notice_id": "8084",
+  "notice_date": "2026-12-04",
+  "title_plain": "Proposal for a 35-storey residential building",
+  "title_official": "Notice of Application - Under the Planning Act - 500 Sheppard Avenue West",
+  "topic": "Planning",
+  "ward": {
+    "code": "06",
+    "name": "York Centre"
+  },
+  "place": {
+    "label": "500 Sheppard Avenue West",
+    "lat": 43.7564560899,
+    "lon": -79.435501043,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8076",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-05, every quote checked word for word",
+  "application_numbers": [
+    "26 264636 NNY 06 OZ"
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8084",
+      "title": "Notice of Application - Under the Planning Act - 500 Sheppard Avenue West",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8076",
+      "snapshot": "snapshots/notice-8084.txt",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-04",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The City has received an application to amend the Official Plan for a 35-storey residential building at 500 Sheppard Avenue West.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to amend the Official Plan to develop a 35-storey residential building."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The Official Plan amendment is proposed, but the record does not state if it has been approved or denied.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to amend the Official Plan to develop a 35-storey residential building."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What the proposed changes to the Official Plan include",
+    "When a decision on the application will be made",
+    "How the proposed building will affect nearby residents or traffic"
+  ],
+  "notice_excerpt": "The application proposes to amend the Official Plan to develop a 35-storey residential building.",
+  "updates": [
+    {
+      "date": "2026-12-05",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 2 of 2 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-05"
+}
