@@ -1,0 +1,179 @@
+{
+  "id": "notice-8103",
+  "source": "opendata",
+  "notice_id": "8103",
+  "notice_date": "2026-12-08",
+  "title_plain": "Changes to rental housing demolition at 680 and 688 Sheppard East",
+  "title_official": "Notice of Public Meeting - Rental Housing Demolition - 680 and 688 Sheppard Avenue East",
+  "topic": "Meetings",
+  "ward": {
+    "code": "17",
+    "name": "Don Valley North"
+  },
+  "place": {
+    "label": "680 Sheppard Avenue East",
+    "lat": 43.769084114,
+    "lon": -79.379673684,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8101",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-09, every quote checked word for word",
+  "application_numbers": [
+    "19 248116 NNY 17 RH "
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8103",
+      "title": "Notice of Public Meeting - Rental Housing Demolition - 680 and 688 Sheppard Avenue East",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8101",
+      "snapshot": "snapshots/notice-8103.txt",
+      "retrieved": "2026-12-09"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-08",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    },
+    {
+      "key": "meeting",
+      "body": "committee",
+      "label": "North York Community Council",
+      "date": "2027-01-04",
+      "result": null,
+      "result_claim": null,
+      "can_speak": true
+    }
+  ],
+  "say": {
+    "deadline": "2026-12-31T12:00:00-05:00",
+    "deadline_claim": "r1",
+    "meeting": "2027-01-04T09:30:00-05:00",
+    "meeting_claim": "r2",
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "r1",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this deadline to comment or ask to speak.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "If you wish to address the North York Community Council directly, please register by e-mail to nycc@toronto.ca or by phone at 416-392-4666, no later than 12:00 p.m. on December 31, 2026 ."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this date for the public meeting.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Date: January 4, 2027 Time: 9:30 a.m. or as soon as possible thereafter"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "meeting",
+      "lenses": [
+        "rent",
+        "nearby"
+      ],
+      "text": "A developer wants to change the approved plans for demolishing 47 rental units at 680 and 688 Sheppard Avenue East.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The applicant has applied to amend the approval conditions of the Rental Housing Demolition application"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "what",
+      "stage": null,
+      "lenses": [
+        "rent"
+      ],
+      "text": "The new plan includes a six-storey podium and two towers (28 and 37 storeys) with 47 replacement rental units.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "submitted a new Official Plan Amendment and Zoning By-law Amendment application (26 156705 NNY 17 OZ) to redevelop 680 and 688 Sheppard East with a new mixed-use building with a six-storey podium and two towers of 28 and 37 storeys containing 47 replacement rental units"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "why",
+      "stage": null,
+      "lenses": [
+        "rent"
+      ],
+      "text": "The changes propose updates to floor plans for replacement units and link to new zoning rules.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The amended Rental Housing Demolition application proposes changes to the floor plans for the replacement rental dwelling units and updated references to the new Official Plan and Zoning By-law Amendment application"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c4",
+      "section": "changed",
+      "stage": null,
+      "lenses": [
+        "rent"
+      ],
+      "text": "City Council already approved the demolition in April 2024, with conditions to replace the 47 units and help tenants.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The Rental Housing Demolition application (19 248116 NNY 17 RH) to demolish 47 existing rental dwelling units at 680 and 688 Sheppard Avenue East was approved by City Council on April 17 and 18, 2024 (2024.NY12.8). This approval included conditions to provide 47 replacement rental units and tenant assistance to lessen hardship for impacted tenants"
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What specific changes are proposed to the replacement unit floor plans?",
+    "What exact help will tenants get during the demolition?",
+    "When will the demolition and construction start?"
+  ],
+  "notice_excerpt": "The amended Rental Housing Demolition application proposes changes to the floor plans for the replacement rental dwelling units and updated references to the new Official Plan and Zoning By-law Amendment application.",
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 4 of 4 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-09"
+}
