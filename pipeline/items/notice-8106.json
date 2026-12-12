@@ -1,0 +1,214 @@
+{
+  "id": "notice-8106",
+  "source": "opendata",
+  "notice_id": "8106",
+  "notice_date": "2026-12-09",
+  "title_plain": "Meeting about rental building demolition and new housing",
+  "title_official": "Notice of Public Meeting - Rental Housing Demolition - 1601-1603 Bathurst Street",
+  "topic": "Meetings",
+  "ward": {
+    "code": "12",
+    "name": "Toronto-St. Paul's"
+  },
+  "place": {
+    "label": "1601 Bathurst Street",
+    "lat": 43.68919933,
+    "lon": -79.420480209,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8100",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-11, every quote checked word for word",
+  "application_numbers": [
+    "22 148358 STE 12 RH"
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8106",
+      "title": "Notice of Public Meeting - Rental Housing Demolition - 1601-1603 Bathurst Street",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8100",
+      "snapshot": "snapshots/notice-8106.txt",
+      "retrieved": "2026-12-11"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-09",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    },
+    {
+      "key": "meeting",
+      "body": "committee",
+      "label": "Toronto and East York Community Council",
+      "date": "2027-01-06",
+      "result": null,
+      "result_claim": null,
+      "can_speak": true
+    }
+  ],
+  "say": {
+    "deadline": "2027-01-05T12:00:00-05:00",
+    "deadline_claim": "r1",
+    "meeting": "2027-01-06T10:00:00-05:00",
+    "meeting_claim": "r2",
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "r1",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this deadline to comment or ask to speak.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "If you wish to address the Toronto and East York Community Council directly, please register by e-mail to teycc@toronto.ca or by phone at 416-392-7033 , no later than 12:00 p.m. on January 5, 2027 ."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this date for the public meeting.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Date: January 6, 2027 Time: 10:00 a.m., or as soon as possible thereafter"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "rent",
+        "nearby"
+      ],
+      "text": "The Azuria Group proposes to demolish 9 rental units at 1601 Bathurst Street and build a new residential building with 106 units, including 10 replacement rental units.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to demolish nine (9) existing rental dwelling units at 1601 Bathurst Street and redevelop the site with a residential building containing a total of 106 residential units, including ten (10) replacement rental dwelling units"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "rent"
+      ],
+      "text": "73 rental units at 1603 Bathurst Street will remain.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "73 retained rental dwelling units at 1603 Bathurst Street"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "rent"
+      ],
+      "text": "A Tenant Assistance Plan is proposed to help tenants affected by the demolition.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "A Tenant Assistance Plan is proposed to lessen hardship for impacted tenants"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c4",
+      "section": "why",
+      "stage": "notice",
+      "lenses": [
+        "rent"
+      ],
+      "text": "The City must approve the demolition because the property has more than six rental units.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Under the City of Toronto Act, 2006 , the demolition of a rental property with six or more dwelling units is prohibited without obtaining a permit from the City"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c5",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "rent"
+      ],
+      "text": "A related plan for zoning changes has been approved in principle by the Ontario Land Tribunal.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "A related Official Plan and Zoning By-law Amendment application (19 211934 STE 12 OZ) has been approved in principle by the Ontario Land Tribunal"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c6",
+      "section": "what",
+      "stage": "meeting",
+      "lenses": [
+        "rent",
+        "nearby"
+      ],
+      "text": "The Toronto and East York Community Council will hold a public meeting on January 6, 2027, to hear input and make recommendations to City Council.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Toronto and East York Community Council will receive input and review the proposal and any other material placed before it, in order to make recommendations on the application"
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What the Tenant Assistance Plan includes",
+    "When the demolition would start if approved",
+    "How long construction would take",
+    "What the new building will look like",
+    "How much rent will be for the replacement units"
+  ],
+  "notice_excerpt": "A Tenant Assistance Plan is proposed to lessen hardship for impacted tenants.",
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 6 of 6 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-11"
+}

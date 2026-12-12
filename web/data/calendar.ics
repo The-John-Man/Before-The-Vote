@@ -3,19 +3,51 @@ VERSION:2.0
 PRODID:-//Before the Vote//CIVIC Hack 2026//EN
 X-WR-CALNAME:Before the Vote: dates to have your say
 BEGIN:VEVENT
+UID:notice-8102@before-the-vote
+DTSTAMP:20261212T022625Z
+DTSTART:20261231T160000Z
+DTEND:20261231T170000Z
+SUMMARY:Deadline to comment: Public meeting on rental building demolition and replacement
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8094
+END:VEVENT
+BEGIN:VEVENT
 UID:notice-8103@before-the-vote
-DTSTAMP:20261210T000252Z
+DTSTAMP:20261212T022625Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Changes to rental housing demolition at 680 and 688 Sheppard East
 DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8101
 END:VEVENT
 BEGIN:VEVENT
+UID:notice-8104@before-the-vote
+DTSTAMP:20261212T022625Z
+DTSTART:20261231T160000Z
+DTEND:20261231T170000Z
+SUMMARY:Deadline to comment: Public meeting for West Mall development proposal
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8097
+END:VEVENT
+BEGIN:VEVENT
 UID:notice-8105@before-the-vote
-DTSTAMP:20261210T000252Z
+DTSTAMP:20261212T022625Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Public meeting on Sheppard Ave towers proposal
 DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8099
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8106@before-the-vote
+DTSTAMP:20261212T022625Z
+DTSTART:20270105T160000Z
+DTEND:20270105T170000Z
+SUMMARY:Deadline to comment: Meeting about rental building demolition and new housing
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8100
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8107@before-the-vote
+DTSTAMP:20261212T022625Z
+DTSTART:20270105T160000Z
+DTEND:20270105T170000Z
+SUMMARY:Deadline to comment: Public meeting on self-storage zoning change
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8102
 END:VEVENT
 END:VCALENDAR

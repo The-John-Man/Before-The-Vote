@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:02:52+00:00",
+  "generated_at": "2026-12-12T02:26:25+00:00",
   "municipality": {
     "name": "City of Toronto",
     "short": "Toronto",
@@ -4011,6 +4011,213 @@
       "facts_only": false
     },
     {
+      "id": "notice-8102",
+      "source": "opendata",
+      "notice_id": "8102",
+      "notice_date": "2026-12-09",
+      "title_plain": "Public meeting on rental building demolition and replacement",
+      "title_official": "Notice of Public Meeting - Rental Housing Demolition - 2405-2417 Lake Shore Boulevard West",
+      "topic": "Meetings",
+      "ward": {
+        "code": "03",
+        "name": "Etobicoke-Lakeshore"
+      },
+      "place": {
+        "label": "2405 Lake Shore Boulevard West",
+        "lat": 43.61434789,
+        "lon": -79.488643664,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8094",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-11, every quote checked word for word",
+      "application_numbers": [
+        "21 246210 WET 03 RH"
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8102",
+          "title": "Notice of Public Meeting - Rental Housing Demolition - 2405-2417 Lake Shore Boulevard West",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8094",
+          "snapshot": "snapshots/notice-8102.txt",
+          "retrieved": "2026-12-11"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-09",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Etobicoke York Community Council",
+          "date": "2027-01-04",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": "2026-12-31T12:00:00-05:00",
+        "deadline_claim": "r1",
+        "meeting": "2027-01-04T09:30:00-05:00",
+        "meeting_claim": "r2",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address the Etobicoke Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579, no later than 12:00 p.m. on December 31, 2026 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 4, 2027 Time: 9:30 am or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "meeting",
+          "lenses": [
+            "rent",
+            "nearby"
+          ],
+          "text": "A developer proposes to demolish 27 rental units and build 29 rental units at 2405-2417 Lake Shore Boulevard West.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The application proposes to demolish 27 existing rental units at 2405-2417 Lake Shore Boulevard West and replace them with 29 rental units as part of the site's redevelopment.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "what",
+          "stage": "meeting",
+          "lenses": [
+            "rent"
+          ],
+          "text": "Tenant relocation and assistance is proposed to help affected renters.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Tenant relocation and assistance is proposed to lessen hardship for impacted tenants.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "rent"
+          ],
+          "text": "The city requires a permit to demolish rental properties with six or more units.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Under the City of Toronto Act, 2006 , the demolition of a rental property with six or more dwelling units is prohibited without obtaining a permit from the City.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c4",
+          "section": "changed",
+          "stage": null,
+          "lenses": [
+            "rent"
+          ],
+          "text": "The Ontario Land Tribunal already approved changes to the official plan and zoning for this site.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The related Official Plan Amendment and Zoning By-law Amendment applications (21 235704 WET 03 OZ) were approved by the Ontario Land Tribunal.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What specific relocation assistance is being offered to tenants?",
+        "When would the demolition and construction happen?",
+        "What will the new rental units cost?"
+      ],
+      "notice_excerpt": "The application proposes to demolish 27 existing rental units at 2405-2417 Lake Shore Boulevard West and replace them with 29 rental units as part of the site's redevelopment.",
+      "updates": [
+        {
+          "date": "2026-12-11",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 4 of 4 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-11",
+      "facts_only": false
+    },
+    {
       "id": "notice-8103",
       "source": "opendata",
       "notice_id": "8103",
@@ -4083,40 +4290,6 @@
         "meeting_from": "sentence"
       },
       "claims": [
-        {
-          "id": "r1",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this deadline to comment or ask to speak.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "If you wish to address the North York Community Council directly, please register by e-mail to nycc@toronto.ca or by phone at 416-392-4666, no later than 12:00 p.m. on December 31, 2026 .",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
-          "id": "r2",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this date for the public meeting.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "Date: January 4, 2027 Time: 9:30 a.m. or as soon as possible thereafter",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
         {
           "id": "c1",
           "section": "what",
@@ -4193,6 +4366,40 @@
           ],
           "ai_drafted": true,
           "verified": true
+        },
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address the North York Community Council directly, please register by e-mail to nycc@toronto.ca or by phone at 416-392-4666, no later than 12:00 p.m. on December 31, 2026 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 4, 2027 Time: 9:30 a.m. or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
         }
       ],
       "votes": [],
@@ -4215,6 +4422,214 @@
         }
       ],
       "ai_drafted_on": "2026-12-09",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8104",
+      "source": "opendata",
+      "notice_id": "8104",
+      "notice_date": "2026-12-09",
+      "title_plain": "Public meeting for West Mall development proposal",
+      "title_official": "Notice of Public Meeting - Request to Amend the Official, Zoning By-law and Draft Plan of Subdivision - 25 The West Mall (Phase 1)",
+      "topic": "Planning",
+      "ward": {
+        "code": "03",
+        "name": "Etobicoke-Lakeshore"
+      },
+      "place": {
+        "label": "25 The West Mall",
+        "lat": 43.611947103,
+        "lon": -79.55720701,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8097",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-11, every quote checked word for word",
+      "application_numbers": [
+        "26 192956 WET 03 OZ",
+        "21 236433 WET 03 OZ",
+        "21 236477 WET 03 SB"
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8104",
+          "title": "Notice of Public Meeting - Request to Amend the Official, Zoning By-law and Draft Plan of Subdivision - 25 The West Mall (Phase 1)",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8097",
+          "snapshot": "snapshots/notice-8104.txt",
+          "retrieved": "2026-12-11"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-09",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Etobicoke York Community Council",
+          "date": "2027-01-04",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": "2026-12-31T12:00:00-05:00",
+        "deadline_claim": "r1",
+        "meeting": "2027-01-04T09:30:00-05:00",
+        "meeting_claim": "r2",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address the Etobicoke York Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579 , no later than 12:00 p.m. on December 31, 2026 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 4, 2027 Time: 9:30 a.m. or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "A public meeting will review a proposal for a mixed-use development at 25 The West Mall.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Request to Amend the Official Plan and Zoning By-law",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "rent"
+          ],
+          "text": "The proposal includes 1,650 residential units in buildings up to 41 storeys tall.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "1,650 residential units, a 2,097.6 square metre public park",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "why",
+          "stage": "meeting",
+          "lenses": [
+            "business"
+          ],
+          "text": "The Etobicoke York Community Council will review the proposal to make recommendations.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The Etobicoke York Community Council will receive input and review the proposal",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c4",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "drive"
+          ],
+          "text": "The proposal includes a new public street and pedestrian connections.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "a new public street, three new pedestrian mid-block connections",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What the final decision on the proposal will be",
+        "How the new public park will be maintained",
+        "What the timeline for construction is"
+      ],
+      "notice_excerpt": "The Draft Plan of Subdivision application is to create parcels to support the proposed development.",
+      "updates": [
+        {
+          "date": "2026-12-11",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 4 of 4 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-11",
       "facts_only": false
     },
     {
@@ -4291,40 +4706,6 @@
       },
       "claims": [
         {
-          "id": "r1",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this deadline to comment or ask to speak.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "If you wish to address North York Community Council directly, please register by e-mail to nycc@toronto.ca or by phone at 416-392-4666 , no later than 12:00 p.m. on December 31, 2026 .",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
-          "id": "r2",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this date for the public meeting.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "Date: January 4, 2027 Time: 9:30 a.m. or as soon as possible thereafter",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
           "id": "c1",
           "section": "what",
           "stage": "notice",
@@ -4400,6 +4781,40 @@
           ],
           "ai_drafted": true,
           "verified": true
+        },
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address North York Community Council directly, please register by e-mail to nycc@toronto.ca or by phone at 416-392-4666 , no later than 12:00 p.m. on December 31, 2026 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 4, 2027 Time: 9:30 a.m. or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
         }
       ],
       "votes": [],
@@ -4422,6 +4837,441 @@
         }
       ],
       "ai_drafted_on": "2026-12-09",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8106",
+      "source": "opendata",
+      "notice_id": "8106",
+      "notice_date": "2026-12-09",
+      "title_plain": "Meeting about rental building demolition and new housing",
+      "title_official": "Notice of Public Meeting - Rental Housing Demolition - 1601-1603 Bathurst Street",
+      "topic": "Meetings",
+      "ward": {
+        "code": "12",
+        "name": "Toronto-St. Paul's"
+      },
+      "place": {
+        "label": "1601 Bathurst Street",
+        "lat": 43.68919933,
+        "lon": -79.420480209,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8100",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-11, every quote checked word for word",
+      "application_numbers": [
+        "22 148358 STE 12 RH"
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8106",
+          "title": "Notice of Public Meeting - Rental Housing Demolition - 1601-1603 Bathurst Street",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8100",
+          "snapshot": "snapshots/notice-8106.txt",
+          "retrieved": "2026-12-11"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-09",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": "2027-01-05T12:00:00-05:00",
+        "deadline_claim": "r1",
+        "meeting": "2027-01-06T10:00:00-05:00",
+        "meeting_claim": "r2",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address the Toronto and East York Community Council directly, please register by e-mail to teycc@toronto.ca or by phone at 416-392-7033 , no later than 12:00 p.m. on January 5, 2027 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 6, 2027 Time: 10:00 a.m., or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "rent",
+            "nearby"
+          ],
+          "text": "The Azuria Group proposes to demolish 9 rental units at 1601 Bathurst Street and build a new residential building with 106 units, including 10 replacement rental units.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The application proposes to demolish nine (9) existing rental dwelling units at 1601 Bathurst Street and redevelop the site with a residential building containing a total of 106 residential units, including ten (10) replacement rental dwelling units",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "rent"
+          ],
+          "text": "73 rental units at 1603 Bathurst Street will remain.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "73 retained rental dwelling units at 1603 Bathurst Street",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "rent"
+          ],
+          "text": "A Tenant Assistance Plan is proposed to help tenants affected by the demolition.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "A Tenant Assistance Plan is proposed to lessen hardship for impacted tenants",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c4",
+          "section": "why",
+          "stage": "notice",
+          "lenses": [
+            "rent"
+          ],
+          "text": "The City must approve the demolition because the property has more than six rental units.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Under the City of Toronto Act, 2006 , the demolition of a rental property with six or more dwelling units is prohibited without obtaining a permit from the City",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c5",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "rent"
+          ],
+          "text": "A related plan for zoning changes has been approved in principle by the Ontario Land Tribunal.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "A related Official Plan and Zoning By-law Amendment application (19 211934 STE 12 OZ) has been approved in principle by the Ontario Land Tribunal",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c6",
+          "section": "what",
+          "stage": "meeting",
+          "lenses": [
+            "rent",
+            "nearby"
+          ],
+          "text": "The Toronto and East York Community Council will hold a public meeting on January 6, 2027, to hear input and make recommendations to City Council.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Toronto and East York Community Council will receive input and review the proposal and any other material placed before it, in order to make recommendations on the application",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What the Tenant Assistance Plan includes",
+        "When the demolition would start if approved",
+        "How long construction would take",
+        "What the new building will look like",
+        "How much rent will be for the replacement units"
+      ],
+      "notice_excerpt": "A Tenant Assistance Plan is proposed to lessen hardship for impacted tenants.",
+      "updates": [
+        {
+          "date": "2026-12-11",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 6 of 6 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-11",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8107",
+      "source": "opendata",
+      "notice_id": "8107",
+      "notice_date": "2026-12-10",
+      "title_plain": "Public meeting on self-storage zoning change",
+      "title_official": "Notice of Public Meeting - Request to amend the Zoning By-law - 2-90 Bloor Street East",
+      "topic": "Planning",
+      "ward": {
+        "code": "11",
+        "name": "University-Rosedale"
+      },
+      "place": {
+        "label": "2 Bloor Street East",
+        "lat": 43.6707278444,
+        "lon": -79.3855547228,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8102",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-11, every quote checked word for word",
+      "application_numbers": [
+        "26 148240 STE 11 OZ"
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8107",
+          "title": "Notice of Public Meeting - Request to amend the Zoning By-law - 2-90 Bloor Street East",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8102",
+          "snapshot": "snapshots/notice-8107.txt",
+          "retrieved": "2026-12-11"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-10",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": "2027-01-05T12:00:00-05:00",
+        "deadline_claim": "r1",
+        "meeting": "2027-01-06T10:00:00-05:00",
+        "meeting_claim": "r2",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address Toronto and East York Community Council directly, please register by e-mail to teycc@toronto.ca or by phone at 416-392-7033 , no later than 12:00 p.m. on January 5, 2027 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 6, 2027 Time: 10:00 a.m., or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "business"
+          ],
+          "text": "A proposal to allow self-storage use on floors two through five of a building at 2-90 Bloor Street East is being considered.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Application to amend the Zoning By-law to add a use permission for a Self-storage Warehouse on floors two through five of the existing podium of the building at 2-90 Bloor Street East.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": "notice",
+          "lenses": [
+            "business"
+          ],
+          "text": "The Toronto and East York Community Council will review the proposal and make recommendations to City Council.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The Toronto and East York Community Council will receive input and review the proposal and any other material placed before it, in order to make recommendations on the application.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "business"
+          ],
+          "text": "No new development is proposed, and parking and loading will be accessed from Asquith Avenue.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "No new development is proposed and parking and loading will be accessed from Asquith Avenue.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "How the self-storage use will impact nearby businesses or residents.",
+        "Whether the proposal will be approved or rejected.",
+        "What specific concerns the Community Council might have about the proposal."
+      ],
+      "notice_excerpt": "No new development is proposed and parking and loading will be accessed from Asquith Avenue.",
+      "updates": [
+        {
+          "date": "2026-12-11",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-11",
       "facts_only": false
     }
   ]

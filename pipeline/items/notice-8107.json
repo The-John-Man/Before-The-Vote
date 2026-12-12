@@ -1,0 +1,162 @@
+{
+  "id": "notice-8107",
+  "source": "opendata",
+  "notice_id": "8107",
+  "notice_date": "2026-12-10",
+  "title_plain": "Public meeting on self-storage zoning change",
+  "title_official": "Notice of Public Meeting - Request to amend the Zoning By-law - 2-90 Bloor Street East",
+  "topic": "Planning",
+  "ward": {
+    "code": "11",
+    "name": "University-Rosedale"
+  },
+  "place": {
+    "label": "2 Bloor Street East",
+    "lat": 43.6707278444,
+    "lon": -79.3855547228,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8102",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-11, every quote checked word for word",
+  "application_numbers": [
+    "26 148240 STE 11 OZ"
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8107",
+      "title": "Notice of Public Meeting - Request to amend the Zoning By-law - 2-90 Bloor Street East",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8102",
+      "snapshot": "snapshots/notice-8107.txt",
+      "retrieved": "2026-12-11"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-10",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    },
+    {
+      "key": "meeting",
+      "body": "committee",
+      "label": "Toronto and East York Community Council",
+      "date": "2027-01-06",
+      "result": null,
+      "result_claim": null,
+      "can_speak": true
+    }
+  ],
+  "say": {
+    "deadline": "2027-01-05T12:00:00-05:00",
+    "deadline_claim": "r1",
+    "meeting": "2027-01-06T10:00:00-05:00",
+    "meeting_claim": "r2",
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "r1",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this deadline to comment or ask to speak.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "If you wish to address Toronto and East York Community Council directly, please register by e-mail to teycc@toronto.ca or by phone at 416-392-7033 , no later than 12:00 p.m. on January 5, 2027 ."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this date for the public meeting.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Date: January 6, 2027 Time: 10:00 a.m., or as soon as possible thereafter"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "business"
+      ],
+      "text": "A proposal to allow self-storage use on floors two through five of a building at 2-90 Bloor Street East is being considered.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Application to amend the Zoning By-law to add a use permission for a Self-storage Warehouse on floors two through five of the existing podium of the building at 2-90 Bloor Street East."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": "notice",
+      "lenses": [
+        "business"
+      ],
+      "text": "The Toronto and East York Community Council will review the proposal and make recommendations to City Council.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The Toronto and East York Community Council will receive input and review the proposal and any other material placed before it, in order to make recommendations on the application."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "business"
+      ],
+      "text": "No new development is proposed, and parking and loading will be accessed from Asquith Avenue.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "No new development is proposed and parking and loading will be accessed from Asquith Avenue."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "How the self-storage use will impact nearby businesses or residents.",
+    "Whether the proposal will be approved or rejected.",
+    "What specific concerns the Community Council might have about the proposal."
+  ],
+  "notice_excerpt": "No new development is proposed and parking and loading will be accessed from Asquith Avenue.",
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-11"
+}

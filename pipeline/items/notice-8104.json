@@ -1,0 +1,180 @@
+{
+  "id": "notice-8104",
+  "source": "opendata",
+  "notice_id": "8104",
+  "notice_date": "2026-12-09",
+  "title_plain": "Public meeting for West Mall development proposal",
+  "title_official": "Notice of Public Meeting - Request to Amend the Official, Zoning By-law and Draft Plan of Subdivision - 25 The West Mall (Phase 1)",
+  "topic": "Planning",
+  "ward": {
+    "code": "03",
+    "name": "Etobicoke-Lakeshore"
+  },
+  "place": {
+    "label": "25 The West Mall",
+    "lat": 43.611947103,
+    "lon": -79.55720701,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8097",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-11, every quote checked word for word",
+  "application_numbers": [
+    "26 192956 WET 03 OZ",
+    "21 236433 WET 03 OZ",
+    "21 236477 WET 03 SB"
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8104",
+      "title": "Notice of Public Meeting - Request to Amend the Official, Zoning By-law and Draft Plan of Subdivision - 25 The West Mall (Phase 1)",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8097",
+      "snapshot": "snapshots/notice-8104.txt",
+      "retrieved": "2026-12-11"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-09",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    },
+    {
+      "key": "meeting",
+      "body": "committee",
+      "label": "Etobicoke York Community Council",
+      "date": "2027-01-04",
+      "result": null,
+      "result_claim": null,
+      "can_speak": true
+    }
+  ],
+  "say": {
+    "deadline": "2026-12-31T12:00:00-05:00",
+    "deadline_claim": "r1",
+    "meeting": "2027-01-04T09:30:00-05:00",
+    "meeting_claim": "r2",
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "r1",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this deadline to comment or ask to speak.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "If you wish to address the Etobicoke York Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579 , no later than 12:00 p.m. on December 31, 2026 ."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this date for the public meeting.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Date: January 4, 2027 Time: 9:30 a.m. or as soon as possible thereafter"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "A public meeting will review a proposal for a mixed-use development at 25 The West Mall.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Request to Amend the Official Plan and Zoning By-law"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "rent"
+      ],
+      "text": "The proposal includes 1,650 residential units in buildings up to 41 storeys tall.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "1,650 residential units, a 2,097.6 square metre public park"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "why",
+      "stage": "meeting",
+      "lenses": [
+        "business"
+      ],
+      "text": "The Etobicoke York Community Council will review the proposal to make recommendations.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The Etobicoke York Community Council will receive input and review the proposal"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c4",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "drive"
+      ],
+      "text": "The proposal includes a new public street and pedestrian connections.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "a new public street, three new pedestrian mid-block connections"
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What the final decision on the proposal will be",
+    "How the new public park will be maintained",
+    "What the timeline for construction is"
+  ],
+  "notice_excerpt": "The Draft Plan of Subdivision application is to create parcels to support the proposed development.",
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 4 of 4 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-11"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "notice-8102",
+  "source": "opendata",
+  "notice_id": "8102",
+  "notice_date": "2026-12-09",
+  "title_plain": "Public meeting on rental building demolition and replacement",
+  "title_official": "Notice of Public Meeting - Rental Housing Demolition - 2405-2417 Lake Shore Boulevard West",
+  "topic": "Meetings",
+  "ward": {
+    "code": "03",
+    "name": "Etobicoke-Lakeshore"
+  },
+  "place": {
+    "label": "2405 Lake Shore Boulevard West",
+    "lat": 43.61434789,
+    "lon": -79.488643664,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8094",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-11, every quote checked word for word",
+  "application_numbers": [
+    "21 246210 WET 03 RH"
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8102",
+      "title": "Notice of Public Meeting - Rental Housing Demolition - 2405-2417 Lake Shore Boulevard West",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8094",
+      "snapshot": "snapshots/notice-8102.txt",
+      "retrieved": "2026-12-11"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-09",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    },
+    {
+      "key": "meeting",
+      "body": "committee",
+      "label": "Etobicoke York Community Council",
+      "date": "2027-01-04",
+      "result": null,
+      "result_claim": null,
+      "can_speak": true
+    }
+  ],
+  "say": {
+    "deadline": "2026-12-31T12:00:00-05:00",
+    "deadline_claim": "r1",
+    "meeting": "2027-01-04T09:30:00-05:00",
+    "meeting_claim": "r2",
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "r1",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this deadline to comment or ask to speak.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "If you wish to address the Etobicoke Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579, no later than 12:00 p.m. on December 31, 2026 ."
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this date for the public meeting.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Date: January 4, 2027 Time: 9:30 am or as soon as possible thereafter"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "meeting",
+      "lenses": [
+        "rent",
+        "nearby"
+      ],
+      "text": "A developer proposes to demolish 27 rental units and build 29 rental units at 2405-2417 Lake Shore Boulevard West.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to demolish 27 existing rental units at 2405-2417 Lake Shore Boulevard West and replace them with 29 rental units as part of the site's redevelopment."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "what",
+      "stage": "meeting",
+      "lenses": [
+        "rent"
+      ],
+      "text": "Tenant relocation and assistance is proposed to help affected renters.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Tenant relocation and assistance is proposed to lessen hardship for impacted tenants."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "why",
+      "stage": null,
+      "lenses": [
+        "rent"
+      ],
+      "text": "The city requires a permit to demolish rental properties with six or more units.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Under the City of Toronto Act, 2006 , the demolition of a rental property with six or more dwelling units is prohibited without obtaining a permit from the City."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c4",
+      "section": "changed",
+      "stage": null,
+      "lenses": [
+        "rent"
+      ],
+      "text": "The Ontario Land Tribunal already approved changes to the official plan and zoning for this site.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The related Official Plan Amendment and Zoning By-law Amendment applications (21 235704 WET 03 OZ) were approved by the Ontario Land Tribunal."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What specific relocation assistance is being offered to tenants?",
+    "When would the demolition and construction happen?",
+    "What will the new rental units cost?"
+  ],
+  "notice_excerpt": "The application proposes to demolish 27 existing rental units at 2405-2417 Lake Shore Boulevard West and replace them with 29 rental units as part of the site's redevelopment.",
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 4 of 4 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-11"
+}
