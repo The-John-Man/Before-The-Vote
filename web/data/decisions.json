@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:26:25+00:00",
+  "generated_at": "2026-12-14T00:50:42+00:00",
   "municipality": {
     "name": "City of Toronto",
     "short": "Toronto",
@@ -4084,40 +4084,6 @@
       },
       "claims": [
         {
-          "id": "r1",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this deadline to comment or ask to speak.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "If you wish to address the Etobicoke Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579, no later than 12:00 p.m. on December 31, 2026 .",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
-          "id": "r2",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this date for the public meeting.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "Date: January 4, 2027 Time: 9:30 am or as soon as possible thereafter",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
           "id": "c1",
           "section": "what",
           "stage": "meeting",
@@ -4192,6 +4158,40 @@
             }
           ],
           "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address the Etobicoke Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579, no later than 12:00 p.m. on December 31, 2026 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 4, 2027 Time: 9:30 am or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
           "verified": true
         }
       ],
@@ -4500,40 +4500,6 @@
       },
       "claims": [
         {
-          "id": "r1",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this deadline to comment or ask to speak.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "If you wish to address the Etobicoke York Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579 , no later than 12:00 p.m. on December 31, 2026 .",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
-          "id": "r2",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this date for the public meeting.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "Date: January 4, 2027 Time: 9:30 a.m. or as soon as possible thereafter",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
           "id": "c1",
           "section": "what",
           "stage": "notice",
@@ -4607,6 +4573,40 @@
             }
           ],
           "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address the Etobicoke York Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579 , no later than 12:00 p.m. on December 31, 2026 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 4, 2027 Time: 9:30 a.m. or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
           "verified": true
         }
       ],
@@ -4913,40 +4913,6 @@
       },
       "claims": [
         {
-          "id": "r1",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this deadline to comment or ask to speak.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "If you wish to address the Toronto and East York Community Council directly, please register by e-mail to teycc@toronto.ca or by phone at 416-392-7033 , no later than 12:00 p.m. on January 5, 2027 .",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
-          "id": "r2",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this date for the public meeting.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "Date: January 6, 2027 Time: 10:00 a.m., or as soon as possible thereafter",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
           "id": "c1",
           "section": "what",
           "stage": "notice",
@@ -5061,6 +5027,40 @@
           ],
           "ai_drafted": true,
           "verified": true
+        },
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address the Toronto and East York Community Council directly, please register by e-mail to teycc@toronto.ca or by phone at 416-392-7033 , no later than 12:00 p.m. on January 5, 2027 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 6, 2027 Time: 10:00 a.m., or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
         }
       ],
       "votes": [],
@@ -5161,40 +5161,6 @@
       },
       "claims": [
         {
-          "id": "r1",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this deadline to comment or ask to speak.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "If you wish to address Toronto and East York Community Council directly, please register by e-mail to teycc@toronto.ca or by phone at 416-392-7033 , no later than 12:00 p.m. on January 5, 2027 .",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
-          "id": "r2",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this date for the public meeting.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "Date: January 6, 2027 Time: 10:00 a.m., or as soon as possible thereafter",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
           "id": "c1",
           "section": "what",
           "stage": "notice",
@@ -5250,6 +5216,40 @@
           ],
           "ai_drafted": true,
           "verified": true
+        },
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address Toronto and East York Community Council directly, please register by e-mail to teycc@toronto.ca or by phone at 416-392-7033 , no later than 12:00 p.m. on January 5, 2027 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 6, 2027 Time: 10:00 a.m., or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
         }
       ],
       "votes": [],
@@ -5272,6 +5272,201 @@
         }
       ],
       "ai_drafted_on": "2026-12-11",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8120",
+      "source": "opendata",
+      "notice_id": "8120",
+      "notice_date": "2026-12-11",
+      "title_plain": "Public meeting for 35-storey tower proposal at 32 Richview Road",
+      "title_official": "Notice of Public Meeting - Request to amend the Zoning By-law - 32 Richview Road",
+      "topic": "Planning",
+      "ward": {
+        "code": "02",
+        "name": "Etobicoke Centre"
+      },
+      "place": {
+        "label": "32 Richview Road",
+        "lat": 43.685313204,
+        "lon": -79.514455796,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8115",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-13, every quote checked word for word",
+      "application_numbers": [
+        "25 216160 WET 02 OZ"
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8120",
+          "title": "Notice of Public Meeting - Request to amend the Zoning By-law - 32 Richview Road",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8115",
+          "snapshot": "snapshots/notice-8120.txt",
+          "retrieved": "2026-12-13"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-11",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Etobicoke York Community Council",
+          "date": "2027-01-04",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": "2026-12-31T12:00:00-05:00",
+        "deadline_claim": "r1",
+        "meeting": "2027-01-04T09:30:00-05:00",
+        "meeting_claim": "r2",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address Etobicoke York Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579 , no later than 12:00 p.m. on December 31, 2026 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 4, 2027 Time: 9:30 am or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "meeting",
+          "lenses": [
+            "nearby",
+            "rent"
+          ],
+          "text": "A developer proposes a 35-storey residential tower with 374 units at 32 Richview Road.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Application to amend Zoning By-law 569-2013 to allow a 35-storey residential tower with a seven-storey base building for the property at 32 Richview Road. The proposed development would contain up to 374 dwelling units.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Etobicoke York Community Council will hold a public meeting to hear input before making recommendations to City Council.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The Etobicoke York Community Council will receive input and review the proposal and any other material placed before it, in order to make recommendations on the application. These recommendations will then be forwarded to Toronto City Council for its consideration.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "what",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Residents can comment in writing until City Council makes a final decision, or speak at the meeting if they register by December 31, 2026.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "You can submit written comments up until City Council gives final consideration to the proposal.",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "If you wish to address Etobicoke York Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579, no later than 12:00 p.m. on December 31, 2026.",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What percentage of units will be affordable housing?",
+        "How will traffic and parking be affected?",
+        "What changes to local services (schools, transit) are planned?",
+        "What is the proposed timeline for construction if approved?"
+      ],
+      "notice_excerpt": "The proposed development would contain up to 374 dwelling units.",
+      "updates": [
+        {
+          "date": "2026-12-13",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-13",
       "facts_only": false
     }
   ]
