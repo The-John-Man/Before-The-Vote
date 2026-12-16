@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:50:42+00:00",
+  "generated_at": "2026-12-16T04:17:44+00:00",
   "municipality": {
     "name": "City of Toronto",
     "short": "Toronto",
@@ -5348,40 +5348,6 @@
       },
       "claims": [
         {
-          "id": "r1",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this deadline to comment or ask to speak.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "If you wish to address Etobicoke York Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579 , no later than 12:00 p.m. on December 31, 2026 .",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
-          "id": "r2",
-          "section": "say",
-          "stage": "notice",
-          "lenses": [],
-          "text": "The City's notice gives this date for the public meeting.",
-          "drafted_by": "rule",
-          "sources": [
-            {
-              "doc": "n1",
-              "quote": "Date: January 4, 2027 Time: 9:30 am or as soon as possible thereafter",
-              "page": 1,
-              "verified": true
-            }
-          ],
-          "verified": true
-        },
-        {
           "id": "c1",
           "section": "what",
           "stage": "meeting",
@@ -5444,6 +5410,40 @@
           ],
           "ai_drafted": true,
           "verified": false
+        },
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "If you wish to address Etobicoke York Community Council directly, please register by e-mail to etcc@toronto.ca or by phone at 416-397-4579 , no later than 12:00 p.m. on December 31, 2026 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "r2",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Date: January 4, 2027 Time: 9:30 am or as soon as possible thereafter",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
         }
       ],
       "votes": [],
