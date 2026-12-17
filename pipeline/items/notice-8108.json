@@ -1,0 +1,147 @@
+{
+  "id": "notice-8108",
+  "source": "opendata",
+  "notice_id": "8108",
+  "notice_date": "2026-12-15",
+  "title_plain": "City plans to protect old Parkdale theatre",
+  "title_official": "Notice of Intention to Designate - 1605 Queen Street West",
+  "topic": "Heritage",
+  "ward": {
+    "code": "04",
+    "name": "Parkdale-High Park"
+  },
+  "place": {
+    "label": "1605 Queen Street West",
+    "lat": 43.638869297,
+    "lon": -79.444080894,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8103",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+  "application_numbers": [],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8108",
+      "title": "Notice of Intention to Designate - 1605 Queen Street West",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8103",
+      "snapshot": "snapshots/notice-8108.txt",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-15",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "Council intends to protect the old Parkdale Theatre building under heritage laws.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "intends to designate the property, including the lands, buildings and structures thereon known municipally as 1605 Queen Street West"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The building is rare as one of two remaining old movie theatres in Parkdale, and still has its original fancy ceiling.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "a rare example of an early-20th century purpose-built movie theatre in Parkdale"
+        },
+        {
+          "doc": "n1",
+          "quote": "the only one to have maintained its auditorium space with triple-height volume and ornate plaster ceiling"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "why",
+      "stage": null,
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The theatre was important to movie history in Canada and was designed by a famous architect.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "direct association with Allen Theatre Enterprises, the first movie theatre chain founded in Canada"
+        },
+        {
+          "doc": "n1",
+          "quote": "reflects the work of prominent theatre architect C. Howard Crane"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c4",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "People can object to this plan by January 14, 2027.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "within thirty (30) days of December 15, 2026, which is January 14, 2027"
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What changes the owner would need approval for if the building is protected",
+    "Whether the building can still be used for other purposes",
+    "If there is any money available to help maintain the building"
+  ],
+  "notice_excerpt": null,
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 4 of 4 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-16"
+}

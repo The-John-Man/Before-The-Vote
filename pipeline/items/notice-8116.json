@@ -1,0 +1,126 @@
+{
+  "id": "notice-8116",
+  "source": "opendata",
+  "notice_id": "8116",
+  "notice_date": "2026-12-15",
+  "title_plain": "City plans to protect 28 Cecil Street as a heritage property",
+  "title_official": "Notice of Intention to Designate - 28 Cecil Street (including entrance address at 30 Cecil Street)",
+  "topic": "Heritage",
+  "ward": {
+    "code": "11",
+    "name": "University-Rosedale"
+  },
+  "place": {
+    "label": "28 Cecil Street",
+    "lat": 43.656835605,
+    "lon": -79.396556873,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8111",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+  "application_numbers": [],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8116",
+      "title": "Notice of Intention to Designate - 28 Cecil Street (including entrance address at 30 Cecil Street)",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8111",
+      "snapshot": "snapshots/notice-8116.txt",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-15",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "Council intends to designate 28 Cecil Street (including 30 Cecil Street) as a heritage property under the Ontario Heritage Act.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "TAKE NOTICE that Council for the City of Toronto intends to designate the property, including the lands, buildings and structures thereon known municipally as 28 Cecil Street (including entrance address at 30 Cecil Street) under Part IV, Section 29 of the Ontario Heritage Act"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The property is considered historically significant for its architecture, its connection to early Toronto development, and its role in the changing community over time.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The property at 28 Cecil Street (including the entrance address at 30 Cecil Street) is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value and meets Ontario Regulation 9/06, the provincial criteria prescribed for municipal designation under the categories of design/physical, historical/associative, and contextual value."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": null,
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The property has been a home to various residents over time, reflecting shifts in the area from a wealthy neighborhood to a Jewish community and later part of Chinatown.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "By the beginning of the 1910s, the area was becoming a Jewish community. Cecil Street was now home to synagogues and numerous Jewish organizations and institutions and a focal point of the Jewish community."
+        },
+        {
+          "doc": "n1",
+          "quote": "By 1959, 28 Cecil Street was reflective of the broader shift in neighbourhood demographics when the area became associated as being part of the Chinatown area with both sides of the property gaining Chinese owners."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What specific restrictions or requirements will apply to the property if it is designated as heritage.",
+    "How the designation might affect future renovations or development on the property."
+  ],
+  "notice_excerpt": null,
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-16"
+}

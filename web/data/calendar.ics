@@ -4,7 +4,7 @@ PRODID:-//Before the Vote//CIVIC Hack 2026//EN
 X-WR-CALNAME:Before the Vote: dates to have your say
 BEGIN:VEVENT
 UID:notice-8102@before-the-vote
-DTSTAMP:20261216T041744Z
+DTSTAMP:20261217T011923Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Public meeting on rental building demolition and replacement
@@ -12,7 +12,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8103@before-the-vote
-DTSTAMP:20261216T041744Z
+DTSTAMP:20261217T011923Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Changes to rental housing demolition at 680 and 688 Sheppard East
@@ -20,7 +20,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8104@before-the-vote
-DTSTAMP:20261216T041744Z
+DTSTAMP:20261217T011923Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Public meeting for West Mall development proposal
@@ -28,7 +28,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8105@before-the-vote
-DTSTAMP:20261216T041744Z
+DTSTAMP:20261217T011923Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Public meeting on Sheppard Ave towers proposal
@@ -36,7 +36,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8106@before-the-vote
-DTSTAMP:20261216T041744Z
+DTSTAMP:20261217T011923Z
 DTSTART:20270105T160000Z
 DTEND:20270105T170000Z
 SUMMARY:Deadline to comment: Meeting about rental building demolition and new housing
@@ -44,7 +44,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8107@before-the-vote
-DTSTAMP:20261216T041744Z
+DTSTAMP:20261217T011923Z
 DTSTART:20270105T160000Z
 DTEND:20270105T170000Z
 SUMMARY:Deadline to comment: Public meeting on self-storage zoning change
@@ -52,7 +52,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8120@before-the-vote
-DTSTAMP:20261216T041744Z
+DTSTAMP:20261217T011923Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Public meeting for 35-storey tower proposal at 32 Richview Road

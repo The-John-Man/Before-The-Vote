@@ -1,0 +1,159 @@
+{
+  "id": "notice-8117",
+  "source": "opendata",
+  "notice_id": "8117",
+  "notice_date": "2026-12-15",
+  "title_plain": "City plans to protect historic Bathurst Street church",
+  "title_official": "Notice of Intention to Designate - 736 Bathurst Street",
+  "topic": "Heritage",
+  "ward": {
+    "code": "11",
+    "name": "University-Rosedale"
+  },
+  "place": {
+    "label": "736 Bathurst Street",
+    "lat": 43.663586512,
+    "lon": -79.410876746,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8112",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+  "application_numbers": [],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8117",
+      "title": "Notice of Intention to Designate - 736 Bathurst Street",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8112",
+      "snapshot": "snapshots/notice-8117.txt",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-15",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "Council intends to designate 736 Bathurst Street as a heritage property under the Ontario Heritage Act.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "TAKE NOTICE that Council for the City of Toronto intends to designate the property, including the lands, buildings and structures thereon known municipally as 736 Bathurst Street under Part IV, Section 29 of the Ontario Heritage Act"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The property has cultural heritage value for its design, history, and role in the community.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The property at 736 Bathurst Street is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value and meets Ontario Regulation 9/06, the provincial criteria prescribed for municipal designation under the categories of design/physical, historical/associative, and contextual value."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "what",
+      "stage": null,
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The building is a Gothic Revival-style church from 1887-88 with a 1910-11 Sunday School addition.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The property at 736 Bathurst Street, originally known as the Bathurst Street Methodist Church, is located one block south of Bloor Street at the southwest corner of Bathurst and Lennox streets in the Palmerston - Little Italy neighbourhood. The property comprises an 1887-88, Gothic Revival-style church building with a compatible 1910-11 Sunday School addition at its rear."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c4",
+      "section": "why",
+      "stage": null,
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The church was a community hub for worship, social activities, and arts programs for over a century.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Upon opening in 1888, the extant church building became a place of worship, social and educational activity for its members for nearly 100 years."
+        },
+        {
+          "doc": "n1",
+          "quote": "From the late 1940s through the 1950s one of the most notable users of the church was the 'Beanery Gang' - purportedly the city's most notorious youth street gang - which was given use of part of the church for more wholesome recreational purposes"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c5",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "Objections to the heritage designation must be filed by January 14, 2027.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Notice of an objection to the Notice of Intention to Designate the Property may be served on the City Clerk, Attention: Registrar Secretariat, City Clerk's Office, Toronto City Hall, 2nd Floor West, 100 Queen Street West, Toronto, Ontario, M5H 2N2.; Email: RegistrarCCO@toronto.ca within thirty (30) days of December 15, 2026, which is January 14, 2027."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What changes, if any, the owner plans for the property",
+    "Whether the current use of the property will be affected by the designation",
+    "What financial implications the heritage designation may have for the owner"
+  ],
+  "notice_excerpt": null,
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 4 of 5 sentences passed the word-for-word check, 1 held back."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-16"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "notice-8112",
+  "source": "opendata",
+  "notice_id": "8112",
+  "notice_date": "2026-12-15",
+  "title_plain": "City plans to protect Simcoe Hall as heritage site",
+  "title_official": "Notice of Intention to Designate - 150 College Street (Simcoe Hall - 27 King's College Circle)",
+  "topic": "Heritage",
+  "ward": {
+    "code": "11",
+    "name": "University-Rosedale"
+  },
+  "place": {
+    "label": "150 College Street",
+    "lat": 43.660010425,
+    "lon": -79.392364196,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8107",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+  "application_numbers": [],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8112",
+      "title": "Notice of Intention to Designate - 150 College Street (Simcoe Hall - 27 King's College Circle)",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8107",
+      "snapshot": "snapshots/notice-8112.txt",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-15",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [],
+      "text": "Council for the City of Toronto intends to designate Simcoe Hall as a heritage property.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Council for the City of Toronto intends to designate the property"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [],
+      "text": "Simcoe Hall is considered worthy of designation for its cultural heritage value.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The property at 150 College Street is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": null,
+      "lenses": [],
+      "text": "Simcoe Hall has not been substantially altered since its original construction, except for some interior changes for accessibility.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The property has not been substantially altered since its original construction"
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What specific changes or restrictions will occur if Simcoe Hall is designated as a heritage property?",
+    "How will the designation affect current or future use of the building?",
+    "What financial implications, if any, will the designation have for the University of Toronto?"
+  ],
+  "notice_excerpt": null,
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-16"
+}

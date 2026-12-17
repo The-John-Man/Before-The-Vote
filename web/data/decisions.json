@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:17:44+00:00",
+  "generated_at": "2026-12-17T01:19:23+00:00",
   "municipality": {
     "name": "City of Toronto",
     "short": "Toronto",
@@ -5272,6 +5272,1515 @@
         }
       ],
       "ai_drafted_on": "2026-12-11",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8108",
+      "source": "opendata",
+      "notice_id": "8108",
+      "notice_date": "2026-12-15",
+      "title_plain": "City plans to protect old Parkdale theatre",
+      "title_official": "Notice of Intention to Designate - 1605 Queen Street West",
+      "topic": "Heritage",
+      "ward": {
+        "code": "04",
+        "name": "Parkdale-High Park"
+      },
+      "place": {
+        "label": "1605 Queen Street West",
+        "lat": 43.638869297,
+        "lon": -79.444080894,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8103",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8108",
+          "title": "Notice of Intention to Designate - 1605 Queen Street West",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8103",
+          "snapshot": "snapshots/notice-8108.txt",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-15",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Council intends to protect the old Parkdale Theatre building under heritage laws.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "intends to designate the property, including the lands, buildings and structures thereon known municipally as 1605 Queen Street West",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The building is rare as one of two remaining old movie theatres in Parkdale, and still has its original fancy ceiling.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "a rare example of an early-20th century purpose-built movie theatre in Parkdale",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "the only one to have maintained its auditorium space with triple-height volume and ornate plaster ceiling",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The theatre was important to movie history in Canada and was designed by a famous architect.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "direct association with Allen Theatre Enterprises, the first movie theatre chain founded in Canada",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "reflects the work of prominent theatre architect C. Howard Crane",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c4",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "People can object to this plan by January 14, 2027.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "within thirty (30) days of December 15, 2026, which is January 14, 2027",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What changes the owner would need approval for if the building is protected",
+        "Whether the building can still be used for other purposes",
+        "If there is any money available to help maintain the building"
+      ],
+      "notice_excerpt": null,
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 4 of 4 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-16",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8109",
+      "source": "opendata",
+      "notice_id": "8109",
+      "notice_date": "2026-12-15",
+      "title_plain": "City plans heritage status for apartment tower",
+      "title_official": "Notice of Intention to Designate - 20 Prince Arthur Avenue",
+      "topic": "Heritage",
+      "ward": {
+        "code": "11",
+        "name": "University-Rosedale"
+      },
+      "place": {
+        "label": "20 Prince Arthur Avenue",
+        "lat": 43.66989011,
+        "lon": -79.396554235,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8104",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8109",
+          "title": "Notice of Intention to Designate - 20 Prince Arthur Avenue",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8104",
+          "snapshot": "snapshots/notice-8109.txt",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-15",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Council intends to designate the apartment tower at 20 Prince Arthur Avenue as a heritage property.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Council for the City of Toronto intends to designate the property",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [],
+          "text": "The property is considered culturally significant for its design, history, and association with architect Uno Prii.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The property at 20 Prince Arthur Avenue is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [],
+          "text": "Residents can object to the heritage designation by January 14, 2027.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Notice of an objection to the Notice of Intention to Designate the Property may be served on the City Clerk",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "How the heritage designation might affect current residents or future renovations",
+        "Whether the designation will impact property taxes or rental costs"
+      ],
+      "notice_excerpt": null,
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-16",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8110",
+      "source": "opendata",
+      "notice_id": "8110",
+      "notice_date": "2026-12-15",
+      "title_plain": "City plans to protect 43 Kimbark as a heritage property",
+      "title_official": "Notice of Intention to Designate - 43 Kimbark Boulevard",
+      "topic": "Heritage",
+      "ward": {
+        "code": "08",
+        "name": "Eglinton-Lawrence"
+      },
+      "place": {
+        "label": "43 Kimbark Boulevard",
+        "lat": 43.717821906,
+        "lon": -79.417166636,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8105",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8110",
+          "title": "Notice of Intention to Designate - 43 Kimbark Boulevard",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8105",
+          "snapshot": "snapshots/notice-8110.txt",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-15",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [],
+          "text": "Council intends to protect 43 Kimbark Boulevard as a heritage property under the Ontario Heritage Act.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "TAKE NOTICE that Council for the City of Toronto intends to designate the property, including the lands, buildings and structures thereon known municipally as 43 Kimbark Boulevard under Part IV, Section 29 of the Ontario Heritage Act",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [],
+          "text": "The property is valued for its unique stone Arts and Crafts design, its link to two notable residents, and its setting overlooking a ravine.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The property at 43 Kimbark Boulevard has design and physical value as a unique example of an early 20th century suburban estate constructed out of fieldstone.",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "The property is valued for its direct association with Frank M. Kimbark, who resided at 43 Kimbark Boulevard from 1921-1946.",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "The property is also valued for its direct association with Edward Greenspan, who resided at 43 Kimbark Boulevard for three decades from 1984-2014.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [],
+          "text": "A recent addition built in 2025-2026 is not protected as part of the heritage designation.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "NOTE: The addition constructed in 2025-2026 is not a heritage attribute.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What changes, if any, the owner would need approval for after designation",
+        "Whether the current owner supports the heritage designation"
+      ],
+      "notice_excerpt": null,
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-16",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8111",
+      "source": "opendata",
+      "notice_id": "8111",
+      "notice_date": "2026-12-15",
+      "title_plain": "City plans to protect old Garibaldi House building",
+      "title_official": "Notice of Intention to Designate - 302 King Street East",
+      "topic": "Heritage",
+      "ward": {
+        "code": "13",
+        "name": "Toronto Centre"
+      },
+      "place": {
+        "label": "302 King Street East",
+        "lat": 43.652313605,
+        "lon": -79.364233503,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8106",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8111",
+          "title": "Notice of Intention to Designate - 302 King Street East",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8106",
+          "snapshot": "snapshots/notice-8111.txt",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-15",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Council intends to protect the old Garibaldi House at 302 King Street East as a heritage building.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "TAKE NOTICE that Council for the City of Toronto intends to designate the property, including the lands, buildings and structures thereon known municipally as 302 King Street East under Part IV, Section 29 of the Ontario Heritage Act",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The building is a rare wood-frame hotel from the 1850s that shows the early history of the area.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Constructed between 1858 and 1860, the property contains a two-storey, front-gable wood-frame building known as the Garibaldi House, built in a vernacular Georgian style and originally operated as a hotel and tavern",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "People can object to the heritage plan by January 14, 2027.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Notice of an objection to the Notice of Intention to Designate the Property may be served on the City Clerk... within thirty (30) days of December 15, 2026, which is January 14, 2027.",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What changes the owner might need to make if the building gets heritage status",
+        "Whether the owner supports the heritage plan"
+      ],
+      "notice_excerpt": null,
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-16",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8112",
+      "source": "opendata",
+      "notice_id": "8112",
+      "notice_date": "2026-12-15",
+      "title_plain": "City plans to protect Simcoe Hall as heritage site",
+      "title_official": "Notice of Intention to Designate - 150 College Street (Simcoe Hall - 27 King's College Circle)",
+      "topic": "Heritage",
+      "ward": {
+        "code": "11",
+        "name": "University-Rosedale"
+      },
+      "place": {
+        "label": "150 College Street",
+        "lat": 43.660010425,
+        "lon": -79.392364196,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8107",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8112",
+          "title": "Notice of Intention to Designate - 150 College Street (Simcoe Hall - 27 King's College Circle)",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8107",
+          "snapshot": "snapshots/notice-8112.txt",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-15",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [],
+          "text": "Council for the City of Toronto intends to designate Simcoe Hall as a heritage property.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Council for the City of Toronto intends to designate the property",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [],
+          "text": "Simcoe Hall is considered worthy of designation for its cultural heritage value.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The property at 150 College Street is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": null,
+          "lenses": [],
+          "text": "Simcoe Hall has not been substantially altered since its original construction, except for some interior changes for accessibility.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The property has not been substantially altered since its original construction",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What specific changes or restrictions will occur if Simcoe Hall is designated as a heritage property?",
+        "How will the designation affect current or future use of the building?",
+        "What financial implications, if any, will the designation have for the University of Toronto?"
+      ],
+      "notice_excerpt": null,
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-16",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8113",
+      "source": "opendata",
+      "notice_id": "8113",
+      "notice_date": "2026-12-15",
+      "title_plain": "City plans to protect historic Convocation Hall",
+      "title_official": "Notice of Intention to Designate - 150 College Street (Convocation Hall  31 Kings College Circle)",
+      "topic": "Heritage",
+      "ward": {
+        "code": "11",
+        "name": "University-Rosedale"
+      },
+      "place": {
+        "label": "150 College Street",
+        "lat": 43.660010425,
+        "lon": -79.392364196,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8108",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8113",
+          "title": "Notice of Intention to Designate - 150 College Street (Convocation Hall  31 Kings College Circle)",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8108",
+          "snapshot": "snapshots/notice-8113.txt",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-15",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [],
+          "text": "Council intends to designate Convocation Hall at 150 College Street as a heritage property under the Ontario Heritage Act.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "TAKE NOTICE that Council for the City of Toronto intends to designate the property, including the lands, buildings and structures thereon known municipally as 150 College Street (Convocation Hall – 31 King’s College Circle) under Part IV, Section 29 of the Ontario Heritage Act",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [],
+          "text": "The building has cultural heritage value for its unique rotunda design, Beaux-Arts style, and its long history as a University of Toronto gathering space.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The property at 150 College Street (Convocation Hall - 31 King's College Circle) is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "what",
+          "stage": null,
+          "lenses": [],
+          "text": "The heritage designation would protect features like the copper dome, limestone columns, circular auditorium, and the building's location at King's College Circle.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The following heritage attributes contribute to the cultural heritage value of the subject property",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c4",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [],
+          "text": "Anyone objecting to the heritage designation must submit reasons to the City Clerk by January 14, 2027.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Notice of an objection to the Notice of Intention to Designate the Property may be served on the City Clerk... within thirty (30) days of December 15, 2026, which is January 14, 2027",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Whether the University of Toronto supports this designation",
+        "What specific rules would apply to changes to the building if designated",
+        "How this affects any planned renovations or uses of the building"
+      ],
+      "notice_excerpt": null,
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 4 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-16",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8114",
+      "source": "opendata",
+      "notice_id": "8114",
+      "notice_date": "2026-12-15",
+      "title_plain": "Heritage designation for 7 Meadowcrest Road",
+      "title_official": "Notice of Intention to Designate - 7 Meadowcrest Road",
+      "topic": "Heritage",
+      "ward": {
+        "code": "03",
+        "name": "Etobicoke-Lakeshore"
+      },
+      "place": {
+        "label": "7 Meadow Crest Road",
+        "lat": 43.642264292,
+        "lon": -79.51007801,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8109",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8114",
+          "title": "Notice of Intention to Designate - 7 Meadowcrest Road",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8109",
+          "snapshot": "snapshots/notice-8114.txt",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-15",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Council intends to designate 7 Meadowcrest Road as a heritage property.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "intends to designate the property",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The property has cultural heritage value due to its historical associations and architectural features.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "as a property of cultural heritage value or interest",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Residents can object to the designation by January 14, 2027.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "within thirty (30) days of December 15, 2026",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What specific changes, if any, will the designation impose on the property owner?",
+        "How will the designation affect nearby property values or development?",
+        "What financial support or incentives are available for maintaining a heritage property?"
+      ],
+      "notice_excerpt": null,
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-16",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8115",
+      "source": "opendata",
+      "notice_id": "8115",
+      "notice_date": "2026-12-15",
+      "title_plain": "City plans to protect historic house at 8 Arnold Avenue",
+      "title_official": "Notice of Intention to Designate - 8 Arnold Avenue",
+      "topic": "Heritage",
+      "ward": {
+        "code": "05",
+        "name": "York South-Weston"
+      },
+      "place": {
+        "label": "8 Arnold Avenue",
+        "lat": 43.68255617,
+        "lon": -79.488424423,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8110",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8115",
+          "title": "Notice of Intention to Designate - 8 Arnold Avenue",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8110",
+          "snapshot": "snapshots/notice-8115.txt",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-15",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Council intends to protect the house at 8 Arnold Avenue as a heritage property.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "TAKE NOTICE that Council for the City of Toronto intends to designate the property, including the lands, buildings and structures thereon known municipally as 8 Arnold Avenue under Part IV, Section 29 of the Ontario Heritage Act",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The house is one of the oldest in Mount Dennis and has ties to a local farming family.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The property at 8 Arnold Avenue is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "The property has historical value for its association with George Marshall (1837 - 1905), a prominent Mount Dennis pioneer farmer and large property owner who constructed the house c.1870s - 1880s.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "People can object to the heritage plan by January 14, 2027.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Notice of an objection to the Notice of Intention to Designate the Property may be served on the City Clerk, Attention: Registrar Secretariat, City Clerk's Office, Toronto City Hall, 2nd Floor West, 100 Queen Street West, Toronto, Ontario, M5H 2N2.; Email: RegistrarCCO@toronto.ca within thirty (30) days of December 15, 2026, which is January 14, 2027.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What changes, if any, the owner must make if the house becomes a heritage property",
+        "How this affects plans to sell or change the house"
+      ],
+      "notice_excerpt": null,
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-16",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8116",
+      "source": "opendata",
+      "notice_id": "8116",
+      "notice_date": "2026-12-15",
+      "title_plain": "City plans to protect 28 Cecil Street as a heritage property",
+      "title_official": "Notice of Intention to Designate - 28 Cecil Street (including entrance address at 30 Cecil Street)",
+      "topic": "Heritage",
+      "ward": {
+        "code": "11",
+        "name": "University-Rosedale"
+      },
+      "place": {
+        "label": "28 Cecil Street",
+        "lat": 43.656835605,
+        "lon": -79.396556873,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8111",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8116",
+          "title": "Notice of Intention to Designate - 28 Cecil Street (including entrance address at 30 Cecil Street)",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8111",
+          "snapshot": "snapshots/notice-8116.txt",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-15",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Council intends to designate 28 Cecil Street (including 30 Cecil Street) as a heritage property under the Ontario Heritage Act.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "TAKE NOTICE that Council for the City of Toronto intends to designate the property, including the lands, buildings and structures thereon known municipally as 28 Cecil Street (including entrance address at 30 Cecil Street) under Part IV, Section 29 of the Ontario Heritage Act",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The property is considered historically significant for its architecture, its connection to early Toronto development, and its role in the changing community over time.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The property at 28 Cecil Street (including the entrance address at 30 Cecil Street) is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value and meets Ontario Regulation 9/06, the provincial criteria prescribed for municipal designation under the categories of design/physical, historical/associative, and contextual value.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The property has been a home to various residents over time, reflecting shifts in the area from a wealthy neighborhood to a Jewish community and later part of Chinatown.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "By the beginning of the 1910s, the area was becoming a Jewish community. Cecil Street was now home to synagogues and numerous Jewish organizations and institutions and a focal point of the Jewish community.",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "By 1959, 28 Cecil Street was reflective of the broader shift in neighbourhood demographics when the area became associated as being part of the Chinatown area with both sides of the property gaining Chinese owners.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What specific restrictions or requirements will apply to the property if it is designated as heritage.",
+        "How the designation might affect future renovations or development on the property."
+      ],
+      "notice_excerpt": null,
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-16",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8117",
+      "source": "opendata",
+      "notice_id": "8117",
+      "notice_date": "2026-12-15",
+      "title_plain": "City plans to protect historic Bathurst Street church",
+      "title_official": "Notice of Intention to Designate - 736 Bathurst Street",
+      "topic": "Heritage",
+      "ward": {
+        "code": "11",
+        "name": "University-Rosedale"
+      },
+      "place": {
+        "label": "736 Bathurst Street",
+        "lat": 43.663586512,
+        "lon": -79.410876746,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8112",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8117",
+          "title": "Notice of Intention to Designate - 736 Bathurst Street",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8112",
+          "snapshot": "snapshots/notice-8117.txt",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-15",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Council intends to designate 736 Bathurst Street as a heritage property under the Ontario Heritage Act.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "TAKE NOTICE that Council for the City of Toronto intends to designate the property, including the lands, buildings and structures thereon known municipally as 736 Bathurst Street under Part IV, Section 29 of the Ontario Heritage Act",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The property has cultural heritage value for its design, history, and role in the community.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The property at 736 Bathurst Street is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value and meets Ontario Regulation 9/06, the provincial criteria prescribed for municipal designation under the categories of design/physical, historical/associative, and contextual value.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "what",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The building is a Gothic Revival-style church from 1887-88 with a 1910-11 Sunday School addition.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The property at 736 Bathurst Street, originally known as the Bathurst Street Methodist Church, is located one block south of Bloor Street at the southwest corner of Bathurst and Lennox streets in the Palmerston - Little Italy neighbourhood. The property comprises an 1887-88, Gothic Revival-style church building with a compatible 1910-11 Sunday School addition at its rear.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c4",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The church was a community hub for worship, social activities, and arts programs for over a century.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Upon opening in 1888, the extant church building became a place of worship, social and educational activity for its members for nearly 100 years.",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "From the late 1940s through the 1950s one of the most notable users of the church was the 'Beanery Gang' - purportedly the city's most notorious youth street gang - which was given use of part of the church for more wholesome recreational purposes",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        },
+        {
+          "id": "c5",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Objections to the heritage designation must be filed by January 14, 2027.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Notice of an objection to the Notice of Intention to Designate the Property may be served on the City Clerk, Attention: Registrar Secretariat, City Clerk's Office, Toronto City Hall, 2nd Floor West, 100 Queen Street West, Toronto, Ontario, M5H 2N2.; Email: RegistrarCCO@toronto.ca within thirty (30) days of December 15, 2026, which is January 14, 2027.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What changes, if any, the owner plans for the property",
+        "Whether the current use of the property will be affected by the designation",
+        "What financial implications the heritage designation may have for the owner"
+      ],
+      "notice_excerpt": null,
+      "updates": [
+        {
+          "date": "2026-12-16",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 4 of 5 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-16",
       "facts_only": false
     },
     {

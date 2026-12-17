@@ -1,0 +1,118 @@
+{
+  "id": "notice-8109",
+  "source": "opendata",
+  "notice_id": "8109",
+  "notice_date": "2026-12-15",
+  "title_plain": "City plans heritage status for apartment tower",
+  "title_official": "Notice of Intention to Designate - 20 Prince Arthur Avenue",
+  "topic": "Heritage",
+  "ward": {
+    "code": "11",
+    "name": "University-Rosedale"
+  },
+  "place": {
+    "label": "20 Prince Arthur Avenue",
+    "lat": 43.66989011,
+    "lon": -79.396554235,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8104",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+  "application_numbers": [],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8109",
+      "title": "Notice of Intention to Designate - 20 Prince Arthur Avenue",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8104",
+      "snapshot": "snapshots/notice-8109.txt",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-15",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "Council intends to designate the apartment tower at 20 Prince Arthur Avenue as a heritage property.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Council for the City of Toronto intends to designate the property"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [],
+      "text": "The property is considered culturally significant for its design, history, and association with architect Uno Prii.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The property at 20 Prince Arthur Avenue is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [],
+      "text": "Residents can object to the heritage designation by January 14, 2027.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Notice of an objection to the Notice of Intention to Designate the Property may be served on the City Clerk"
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "How the heritage designation might affect current residents or future renovations",
+    "Whether the designation will impact property taxes or rental costs"
+  ],
+  "notice_excerpt": null,
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-16"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "notice-8113",
+  "source": "opendata",
+  "notice_id": "8113",
+  "notice_date": "2026-12-15",
+  "title_plain": "City plans to protect historic Convocation Hall",
+  "title_official": "Notice of Intention to Designate - 150 College Street (Convocation Hall  31 Kings College Circle)",
+  "topic": "Heritage",
+  "ward": {
+    "code": "11",
+    "name": "University-Rosedale"
+  },
+  "place": {
+    "label": "150 College Street",
+    "lat": 43.660010425,
+    "lon": -79.392364196,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8108",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+  "application_numbers": [],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8113",
+      "title": "Notice of Intention to Designate - 150 College Street (Convocation Hall  31 Kings College Circle)",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8108",
+      "snapshot": "snapshots/notice-8113.txt",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-15",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [],
+      "text": "Council intends to designate Convocation Hall at 150 College Street as a heritage property under the Ontario Heritage Act.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "TAKE NOTICE that Council for the City of Toronto intends to designate the property, including the lands, buildings and structures thereon known municipally as 150 College Street (Convocation Hall – 31 King’s College Circle) under Part IV, Section 29 of the Ontario Heritage Act"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [],
+      "text": "The building has cultural heritage value for its unique rotunda design, Beaux-Arts style, and its long history as a University of Toronto gathering space.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The property at 150 College Street (Convocation Hall - 31 King's College Circle) is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "what",
+      "stage": null,
+      "lenses": [],
+      "text": "The heritage designation would protect features like the copper dome, limestone columns, circular auditorium, and the building's location at King's College Circle.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The following heritage attributes contribute to the cultural heritage value of the subject property"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c4",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [],
+      "text": "Anyone objecting to the heritage designation must submit reasons to the City Clerk by January 14, 2027.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Notice of an objection to the Notice of Intention to Designate the Property may be served on the City Clerk... within thirty (30) days of December 15, 2026, which is January 14, 2027"
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "Whether the University of Toronto supports this designation",
+    "What specific rules would apply to changes to the building if designated",
+    "How this affects any planned renovations or uses of the building"
+  ],
+  "notice_excerpt": null,
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 4 sentences passed the word-for-word check, 1 held back."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-16"
+}

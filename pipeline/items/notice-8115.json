@@ -1,0 +1,126 @@
+{
+  "id": "notice-8115",
+  "source": "opendata",
+  "notice_id": "8115",
+  "notice_date": "2026-12-15",
+  "title_plain": "City plans to protect historic house at 8 Arnold Avenue",
+  "title_official": "Notice of Intention to Designate - 8 Arnold Avenue",
+  "topic": "Heritage",
+  "ward": {
+    "code": "05",
+    "name": "York South-Weston"
+  },
+  "place": {
+    "label": "8 Arnold Avenue",
+    "lat": 43.68255617,
+    "lon": -79.488424423,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8110",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-16, every quote checked word for word",
+  "application_numbers": [],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8115",
+      "title": "Notice of Intention to Designate - 8 Arnold Avenue",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8110",
+      "snapshot": "snapshots/notice-8115.txt",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-15",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "Council intends to protect the house at 8 Arnold Avenue as a heritage property.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "TAKE NOTICE that Council for the City of Toronto intends to designate the property, including the lands, buildings and structures thereon known municipally as 8 Arnold Avenue under Part IV, Section 29 of the Ontario Heritage Act"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The house is one of the oldest in Mount Dennis and has ties to a local farming family.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The property at 8 Arnold Avenue is worthy of designation under Part IV, Section 29 of the Ontario Heritage Act for its cultural heritage value"
+        },
+        {
+          "doc": "n1",
+          "quote": "The property has historical value for its association with George Marshall (1837 - 1905), a prominent Mount Dennis pioneer farmer and large property owner who constructed the house c.1870s - 1880s."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "People can object to the heritage plan by January 14, 2027.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Notice of an objection to the Notice of Intention to Designate the Property may be served on the City Clerk, Attention: Registrar Secretariat, City Clerk's Office, Toronto City Hall, 2nd Floor West, 100 Queen Street West, Toronto, Ontario, M5H 2N2.; Email: RegistrarCCO@toronto.ca within thirty (30) days of December 15, 2026, which is January 14, 2027."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What changes, if any, the owner must make if the house becomes a heritage property",
+    "How this affects plans to sell or change the house"
+  ],
+  "notice_excerpt": null,
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-16"
+}
