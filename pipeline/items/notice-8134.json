@@ -1,0 +1,130 @@
+{
+  "id": "notice-8134",
+  "source": "opendata",
+  "notice_id": "8134",
+  "notice_date": "2026-12-18",
+  "title_plain": "City considers naming a lane after Wayne Komer",
+  "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane South of Dundas Street West, East of Parkway Avenue",
+  "topic": "Transportation",
+  "ward": {
+    "code": "04",
+    "name": "Parkdale-High Park"
+  },
+  "place": {
+    "label": "Dundas Street West & Parkway Avenue Toronto Ontario",
+    "lat": 43.651589872,
+    "lon": -79.446809092,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8145",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+  "application_numbers": [],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8134",
+      "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane South of Dundas Street West, East of Parkway Avenue",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8145",
+      "snapshot": "snapshots/notice-8134.txt",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-18",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    },
+    {
+      "key": "meeting",
+      "body": "committee",
+      "label": "Toronto and East York Community Council",
+      "date": "2027-01-06",
+      "result": null,
+      "result_claim": null,
+      "can_speak": true
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": "2027-01-06T09:30:00-05:00",
+    "meeting_claim": "r1",
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "r1",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this date for the public meeting.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming."
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The city is considering naming a lane south of Dundas Street West and east of Parkway Avenue 'Wayne Komer Way'.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "To consider a proposal to name a public lane located south of Dundas Street West, east of Parkway Avenue, “Wayne Komer Way”."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "changed",
+      "stage": "meeting",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The Toronto and East York Community Council will hold a meeting on January 6, 2027, to hear from anyone who thinks the naming will affect their property.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "Who is Wayne Komer?",
+    "Why is this lane being considered for naming after Wayne Komer?",
+    "Are there any costs associated with the naming?"
+  ],
+  "notice_excerpt": "To consider a proposal to name a public lane located south of Dundas Street West, east of Parkway Avenue, “Wayne Komer Way”.",
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 2 of 2 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-19"
+}

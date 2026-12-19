@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:19:23+00:00",
+  "generated_at": "2026-12-19T14:59:32+00:00",
   "municipality": {
     "name": "City of Toronto",
     "short": "Toronto",
@@ -6976,6 +6976,2252 @@
         }
       ],
       "ai_drafted_on": "2026-12-13",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8126",
+      "source": "opendata",
+      "notice_id": "8126",
+      "notice_date": "2026-12-18",
+      "title_plain": "Proposed 75-storey building with retail and housing",
+      "title_official": "Notice of Application - Under the Planning Act - 55 Isabella Street",
+      "topic": "Planning",
+      "ward": {
+        "code": "13",
+        "name": "Toronto Centre"
+      },
+      "place": {
+        "label": "55 Isabella Street",
+        "lat": 43.667777746,
+        "lon": -79.383098557,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8137",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [
+        "26 271234 STE 13 OZ"
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8126",
+          "title": "Notice of Application - Under the Planning Act - 55 Isabella Street",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8137",
+          "snapshot": "snapshots/notice-8126.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby",
+            "rent"
+          ],
+          "text": "The City has received an application to build a 75-storey mixed-use building with retail, office space, and 843 dwelling units, including replacing 83 existing rental units.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "permit a 75-storey mixed-use building",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "including the replacement of 83 existing rental dwelling units",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The application proposes changes to zoning and the Official Plan to allow the building.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "which include Official Plan amendment, proposed Draft Plan of Subdivision",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "When the project might start or finish",
+        "How the new rental units will compare to the existing ones",
+        "How the building will affect nearby traffic or parking"
+      ],
+      "notice_excerpt": "The application proposes to permit a 75-storey mixed-use building (250.5 metres including mechanical penthouse) containing 92 square metres of ground floor retail space, 1,064 square metres of office space, and 843 dwelling units, including the replacement of 83 existing rental dwelling units.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 2 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8127",
+      "source": "opendata",
+      "notice_id": "8127",
+      "notice_date": "2026-12-18",
+      "title_plain": "Changes proposed for St. Clair Avenue West building",
+      "title_official": "Notice of Application - Under the Planning Act - 2650-2672 St. Clair Avenue West",
+      "topic": "Planning",
+      "ward": {
+        "code": "05",
+        "name": "York South-Weston"
+      },
+      "place": {
+        "label": "2650 St Clair Avenue West",
+        "lat": 43.666990065,
+        "lon": -79.495942355,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8138",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [
+        "26 256764 WET 05 OZ"
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8127",
+          "title": "Notice of Application - Under the Planning Act - 2650-2672 St. Clair Avenue West",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8138",
+          "snapshot": "snapshots/notice-8127.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "business"
+          ],
+          "text": "The application proposes to remove minimum floor area rules and expand allowed non-residential uses in the building.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "remove the existing minimum gross floor area requirements",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "expand the range of permitted non-residential uses",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "business"
+          ],
+          "text": "The application proposes to amend the Official Plan and Zoning By-law 569-2013.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "amend the Official Plan and Area Specific Policy",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "amend Zoning By-law 569-2013",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What specific non-residential uses will be allowed?",
+        "How will these changes affect nearby businesses or residents?",
+        "When will a decision be made?"
+      ],
+      "notice_excerpt": "The application proposes to amend the Official Plan and Area Specific Policy (SASP) 540 to remove the existing minimum gross floor area requirements and restrictions on the location of specified uses.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 1 of 2 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8128",
+      "source": "opendata",
+      "notice_id": "8128",
+      "notice_date": "2026-12-18",
+      "title_plain": "Plans to remove height limit for housing on Wellington Street",
+      "title_official": "Notice of Intention to Remove a Holding Symbol (H) from Zoning By-law 1246-2026 - 805 and 805A Wellington Street West and 53 Strachan Avenue",
+      "topic": "Planning",
+      "ward": {
+        "code": "10",
+        "name": "Spadina-Fort York"
+      },
+      "place": {
+        "label": "805 Wellington Street West",
+        "lat": 43.640793833,
+        "lon": -79.410078363,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8139",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [
+        "26 266149 STE 10 OZ "
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8128",
+          "title": "Notice of Intention to Remove a Holding Symbol (H) from Zoning By-law 1246-2026 - 805 and 805A Wellington Street West and 53 Strachan Avenue",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8139",
+          "snapshot": "snapshots/notice-8128.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": "2027-01-04",
+        "deadline_claim": "r1",
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Your written comments must be submitted no later than January 4, 2027 , to be considered by the Executive Director, Development Review or their designate, Director, Community Planning, South District.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby",
+            "rent"
+          ],
+          "text": "The city has received an application to remove a height limit (H) to allow an 8-storey building with 81 supportive housing units at 805 and 805A Wellington Street West and 53 Strachan Avenue.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The application proposes to amend Zoning By-law 1246-2026 to remove the holding symbol (H) to permit a residential building of up to 8-storeys (26.5 metres) in height, containing 81 supportive housing dwelling units and associated office and support service spaces at 805 and 805A Wellington Street West and 53 Strachan Avenue.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The application is to allow supportive housing, which includes both living spaces and support services.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "containing 81 supportive housing dwelling units and associated office and support service spaces",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "Residents can send comments by mail or email to the planner by January 4, 2027, for consideration before a decision is made no earlier than January 19, 2027.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Your written comments must be submitted no later than January 4, 2027 , to be considered by the Executive Director, Development Review or their designate, Director, Community Planning, South District. A decision by the Executive Director, Development Review or their designate as to whether to remove the holding symbol (H) will occur no earlier than January 19, 2027 .",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What specific support services will be offered in the building",
+        "How the supportive housing will be managed or operated",
+        "Whether there will be any changes to local infrastructure (like roads or transit) to support the new residents"
+      ],
+      "notice_excerpt": "Detailed information about the proposal, including background information and materials may be made available for review by contacting the Planner noted above or by visiting the City of Toronto’s https://www.toronto.ca/city-government/planning-development/application-information-centre .",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8129",
+      "source": "opendata",
+      "notice_id": "8129",
+      "notice_date": "2026-12-18",
+      "title_plain": "Proposal to remove holding symbol for 42-storey building",
+      "title_official": "Notice of Intention to Remove a Holding Symbol (H) from Zoning By-law 491-2025(OLT) - 1736-1746 Weston Road",
+      "topic": "Planning",
+      "ward": {
+        "code": "05",
+        "name": "York South-Weston"
+      },
+      "place": {
+        "label": "1736 Weston Road",
+        "lat": 43.69789565,
+        "lon": -79.511004574,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8140",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [
+        "26 268020 WET 05 OZ "
+      ],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8129",
+          "title": "Notice of Intention to Remove a Holding Symbol (H) from Zoning By-law 491-2025(OLT) - 1736-1746 Weston Road",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8140",
+          "snapshot": "snapshots/notice-8129.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        }
+      ],
+      "say": {
+        "deadline": "2027-01-04",
+        "deadline_claim": "r1",
+        "meeting": null,
+        "meeting_claim": null,
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": null
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this deadline to comment or ask to speak.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "Your written comments must be submitted no later than January 4, 2027 , to be considered by the Executive Director, Development Review or their designate, Director, Community Planning, Etobicoke York District.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The City has received an application to remove a holding symbol (H) to allow a 42-storey mixed-use building with 420 residential units.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The application to amend Zoning By-law 491-2025(OLT) to remove the holding symbol (H) to permit a 42-storey mixed-use building containing a total of 420 residential units.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [],
+          "text": "The City collects public comments to make informed decisions on the proposal.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "The City collects this information to enable it to make informed decisions on the relevant issue(s).",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [],
+          "text": "A decision on whether to remove the holding symbol (H) will occur no earlier than January 19, 2027.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "A decision by the Executive Director, Development Review or their designate as to whether to remove the holding symbol (H) will occur no earlier than January 19, 2027.",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "What specific conditions must be met to remove the holding symbol?",
+        "How will the proposed building impact nearby traffic or infrastructure?",
+        "What are the next steps if the holding symbol is removed?"
+      ],
+      "notice_excerpt": "Detailed information about the proposal, including background information and materials may be made available for review by contacting the Planner noted above or by visiting the City of Toronto’s https://www.toronto.ca/city-government/planning-development/application-information-centre .",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8133",
+      "source": "opendata",
+      "notice_id": "8133",
+      "notice_date": "2026-12-18",
+      "title_plain": "City to consider naming a new private street",
+      "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of a Proposed Private Street for a Development at 2400-2440 Dundas Street West",
+      "topic": "Transportation",
+      "ward": {
+        "code": "04",
+        "name": "Parkdale-High Park"
+      },
+      "place": {
+        "label": "2400 Dundas Street West",
+        "lat": 43.6581626,
+        "lon": -79.452420347,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8144",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8133",
+          "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of a Proposed Private Street for a Development at 2400-2440 Dundas Street West",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8144",
+          "snapshot": "snapshots/notice-8133.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": "2027-01-06T09:30:00-05:00",
+        "meeting_claim": "r1",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The city is considering naming a new private street at 2400-2440 Dundas Street West as 'Duwisduwi Way'.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "To consider a proposal to name a proposed private street located 2400-2440 Dundas Street West, “Duwisduwi Way”.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Toronto and East York Community Council will hear from anyone who thinks the street name will affect their property.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Community Council will meet on January 6, 2027, to discuss the street name, and people can ask to speak or send comments by noon the day before.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "Please submit your requests to speak and/or comments by 12:00 p.m. the business day before the meeting.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Why the name 'Duwisduwi Way' was chosen",
+        "When the street will be built if the name is approved",
+        "How the name might affect property values or local businesses"
+      ],
+      "notice_excerpt": "To consider a proposal to name a proposed private street located 2400-2440 Dundas Street West, “Duwisduwi Way”.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8134",
+      "source": "opendata",
+      "notice_id": "8134",
+      "notice_date": "2026-12-18",
+      "title_plain": "City considers naming a lane after Wayne Komer",
+      "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane South of Dundas Street West, East of Parkway Avenue",
+      "topic": "Transportation",
+      "ward": {
+        "code": "04",
+        "name": "Parkdale-High Park"
+      },
+      "place": {
+        "label": "Dundas Street West & Parkway Avenue Toronto Ontario",
+        "lat": 43.651589872,
+        "lon": -79.446809092,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8145",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8134",
+          "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane South of Dundas Street West, East of Parkway Avenue",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8145",
+          "snapshot": "snapshots/notice-8134.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": "2027-01-06T09:30:00-05:00",
+        "meeting_claim": "r1",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The city is considering naming a lane south of Dundas Street West and east of Parkway Avenue 'Wayne Komer Way'.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "To consider a proposal to name a public lane located south of Dundas Street West, east of Parkway Avenue, “Wayne Komer Way”.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "changed",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Toronto and East York Community Council will hold a meeting on January 6, 2027, to hear from anyone who thinks the naming will affect their property.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Who is Wayne Komer?",
+        "Why is this lane being considered for naming after Wayne Komer?",
+        "Are there any costs associated with the naming?"
+      ],
+      "notice_excerpt": "To consider a proposal to name a public lane located south of Dundas Street West, east of Parkway Avenue, “Wayne Komer Way”.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 2 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8135",
+      "source": "opendata",
+      "notice_id": "8135",
+      "notice_date": "2026-12-18",
+      "title_plain": "Proposal to name a public lane in Toronto",
+      "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an Existing Public Lane Located south of Bloor Street West, east of Margueretta Street",
+      "topic": "Transportation",
+      "ward": {
+        "code": "09",
+        "name": "Davenport"
+      },
+      "place": {
+        "label": "Bloor Street West & Margueretta Street Toronto Ontario",
+        "lat": 43.658982367,
+        "lon": -79.439731258,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8146",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8135",
+          "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an Existing Public Lane Located south of Bloor Street West, east of Margueretta Street",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8146",
+          "snapshot": "snapshots/notice-8135.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": "2027-01-06T09:30:00-05:00",
+        "meeting_claim": "r1",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Toronto and East York Community Council will consider naming a public lane south of Bloor Street West, east of Margueretta Street, 'Branka Milin-Campbell Lane'.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "To consider a proposal to name an existing Public Lane located south of Bloor Street West, east of Margueretta Street, 'Branka Milin-Campbell Lane'.",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Community Council will hear from anyone who claims their lands will be affected by the naming.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Community Council meeting will be held in person and remotely, and the proceedings will be public.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "This meeting of the Toronto and East York Community Council will be held with members participating in person and remotely, and the proceedings will be conducted publicly.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Why the lane is being named 'Branka Milin-Campbell Lane'",
+        "Who proposed the name and their reasons",
+        "How the name was chosen or who suggested it"
+      ],
+      "notice_excerpt": "To consider a proposal to name an existing Public Lane located south of Bloor Street West, east of Margueretta Street, “Branka Milin-Campbell Lane”.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8136",
+      "source": "opendata",
+      "notice_id": "8136",
+      "notice_date": "2026-12-18",
+      "title_plain": "Proposal to name a lane after Mike Muraca",
+      "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane west of Dufferin Street, extending between Brandon Avenue and Geary Avenue",
+      "topic": "Transportation",
+      "ward": {
+        "code": "09",
+        "name": "Davenport"
+      },
+      "place": {
+        "label": "Brandon Avenue & Dufferin Street Toronto Ontario",
+        "lat": 43.670433512,
+        "lon": -79.439863932,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8147",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8136",
+          "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane west of Dufferin Street, extending between Brandon Avenue and Geary Avenue",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8147",
+          "snapshot": "snapshots/notice-8136.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": "2027-01-06T09:30:00-05:00",
+        "meeting_claim": "r1",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The city is considering naming a lane west of Dufferin Street, between Brandon and Geary Avenues, 'Mike Muraca Lane'.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "To consider a proposal to name a public lane located west of Dufferin Street, extending between Brandon Avenue and Geary Avenue “Mike Muraca Lane”.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "changed",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Toronto and East York Community Council will hold a meeting on January 6, 2027, to hear from anyone who thinks the naming will affect their property.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Who Mike Muraca is or why the lane might be named after them",
+        "What effects, if any, the naming will have on nearby properties",
+        "Whether there is any cost associated with the naming"
+      ],
+      "notice_excerpt": "To consider a proposal to name a public lane located west of Dufferin Street, extending between Brandon Avenue and Geary Avenue “Mike Muraca Lane”.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 2 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8137",
+      "source": "opendata",
+      "notice_id": "8137",
+      "notice_date": "2026-12-18",
+      "title_plain": "City considers naming a lane after the Muraca family",
+      "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane north of Geary Avenue, extending between Dovercourt Road and Delaware Avenue North",
+      "topic": "Transportation",
+      "ward": {
+        "code": "09",
+        "name": "Davenport"
+      },
+      "place": {
+        "label": "Geary Avenue & Dovercourt Road Toronto Ontario",
+        "lat": 43.670709468,
+        "lon": -79.43315146,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8148",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8137",
+          "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane north of Geary Avenue, extending between Dovercourt Road and Delaware Avenue North",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8148",
+          "snapshot": "snapshots/notice-8137.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": "2027-01-06T09:30:00-05:00",
+        "meeting_claim": "r1",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The city is considering naming a lane north of Geary Avenue, between Dovercourt Road and Delaware Avenue, 'Muraca Family Lane'.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "To consider a proposal to name a public lane located north of Geary Avenue, extending between Dovercourt Road and Delaware Avenue North, 'Muraca Family Lane'.",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Toronto and East York Community Council will hear from anyone who thinks the naming will affect their property.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The meeting will be held on January 6, 2027, and people can ask to speak or submit comments by noon the day before.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "Please submit your requests to speak and/or comments by 12:00 p.m. the business day before the meeting.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Why the Muraca family is being honored with the lane name",
+        "How long the lane has been unnamed or if it had a previous name",
+        "What criteria the city uses to name public lanes"
+      ],
+      "notice_excerpt": "To consider a proposal to name a public lane located north of Geary Avenue, extending between Dovercourt Road and Delaware Avenue North, “Muraca Family Lane”.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8138",
+      "source": "opendata",
+      "notice_id": "8138",
+      "notice_date": "2026-12-18",
+      "title_plain": "City considers naming a lane after the Feraday family",
+      "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane located at the second lane south of Bloor Street West, extending between Shaw Street and Crawford Street",
+      "topic": "Transportation",
+      "ward": {
+        "code": "11",
+        "name": "University-Rosedale"
+      },
+      "place": {
+        "label": "Bloor Street West & Shaw Street Toronto Ontario",
+        "lat": 43.662514929,
+        "lon": -79.423250297,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8149",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8138",
+          "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane located at the second lane south of Bloor Street West, extending between Shaw Street and Crawford Street",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8149",
+          "snapshot": "snapshots/notice-8138.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": "2027-01-06T09:30:00-05:00",
+        "meeting_claim": "r1",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The city is considering naming a lane south of Bloor Street West, between Shaw Street and Crawford Street, 'Feraday Family Lane'.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "To consider a proposal to name a public lane located the second lane south of Bloor Street West, extending between Shaw Street and Crawford Street - “Feraday Family Lane”.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Toronto and East York Community Council will hear from anyone who thinks the naming will affect their property.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Community Council will meet on January 6, 2027, to decide on the naming.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Why the lane is being named after the Feraday family",
+        "Who proposed the name 'Feraday Family Lane'",
+        "What the process is for choosing a name for a public lane"
+      ],
+      "notice_excerpt": "To consider a proposal to name a public lane located the second lane south of Bloor Street West, extending between Shaw Street and Crawford Street - “Feraday Family Lane”.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8139",
+      "source": "opendata",
+      "notice_id": "8139",
+      "notice_date": "2026-12-18",
+      "title_plain": "Proposal to name a lane after Carlos Ventin",
+      "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane east of Logan Avenue, extending between Victor Avenue and Simpson Avenue",
+      "topic": "Transportation",
+      "ward": {
+        "code": "14",
+        "name": "Toronto-Danforth"
+      },
+      "place": {
+        "label": "Logan Avenue & Victor Avenue Toronto Ontario",
+        "lat": 43.668599508,
+        "lon": -79.345809886,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8150",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8139",
+          "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane east of Logan Avenue, extending between Victor Avenue and Simpson Avenue",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8150",
+          "snapshot": "snapshots/notice-8139.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": "2027-01-06T09:30:00-05:00",
+        "meeting_claim": "r1",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The city is considering naming a lane east of Logan Avenue, between Victor and Simpson Avenues, 'Carlos Ventin Lane'.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "To consider a proposal to name a public lane located east of Logan Avenue, extending between Victor Avenue and Simpson Avenue 'Carlos Ventin Lane'.",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [],
+          "text": "Residents who think the naming will affect their property can ask to speak at the meeting.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The meeting will be held in person and online on January 6, 2027.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "This meeting of the Toronto and East York Community Council will be held with members participating in person and remotely, and the proceedings will be conducted publicly.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Who Carlos Ventin is and why the lane might be named after them",
+        "How the name 'Carlos Ventin Lane' was chosen",
+        "What happens if the Community Council does not approve the name"
+      ],
+      "notice_excerpt": "To consider a proposal to name a public lane located east of Logan Avenue, extending between Victor Avenue and Simpson Avenue “Carlos Ventin Lane”.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8140",
+      "source": "opendata",
+      "notice_id": "8140",
+      "notice_date": "2026-12-18",
+      "title_plain": "Proposal to name a public lane in Toronto",
+      "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane North of Danforth Avenue, east of Sibley Avenue",
+      "topic": "Transportation",
+      "ward": {
+        "code": "19",
+        "name": "Beaches-East York"
+      },
+      "place": {
+        "label": "Danforth Avenue & Sibley Avenue Toronto Ontario",
+        "lat": 43.690223652,
+        "lon": -79.292685615,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8151",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8140",
+          "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane North of Danforth Avenue, east of Sibley Avenue",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8151",
+          "snapshot": "snapshots/notice-8140.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": "2027-01-06T09:30:00-05:00",
+        "meeting_claim": "r1",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Toronto and East York Community Council will consider naming a public lane north of Danforth Avenue, east of Sibley Avenue, 'Domenic Ferri Lane'.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "To consider a proposal to name a public lane located north of Danforth Avenue, east of Sibley Avenue, 'Domenic Ferri Lane'.",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Community Council will hear from anyone who claims their lands will be affected by the naming.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The meeting will be held in person and remotely, and the proceedings will be public.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "This meeting of the Toronto and East York Community Council will be held with members participating in person and remotely, and the proceedings will be conducted publicly.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Why the lane is being named 'Domenic Ferri Lane'",
+        "Who proposed the name 'Domenic Ferri Lane'",
+        "How the name 'Domenic Ferri Lane' was chosen"
+      ],
+      "notice_excerpt": "To consider a proposal to name a public lane located north of Danforth Avenue, east of Sibley Avenue, “Domenic Ferri Lane”.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8141",
+      "source": "opendata",
+      "notice_id": "8141",
+      "notice_date": "2026-12-18",
+      "title_plain": "City may name a lane after O'Grady",
+      "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane located east of Hammersmith Avenue, extending north of Isleworth Avenue",
+      "topic": "Transportation",
+      "ward": {
+        "code": "19",
+        "name": "Beaches-East York"
+      },
+      "place": {
+        "label": "Hammersmith Avenue East & Isleworth Avenue North Toronto Ontario",
+        "lat": 43.672186724,
+        "lon": -79.294991082,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8152",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8141",
+          "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane located east of Hammersmith Avenue, extending north of Isleworth Avenue",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8152",
+          "snapshot": "snapshots/notice-8141.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": "2027-01-06T09:30:00-05:00",
+        "meeting_claim": "r1",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The city is considering naming a lane east of Hammersmith Avenue and north of Isleworth Avenue 'O'Grady Lane'.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "To consider a proposal to name a public lane located east of Hammersmith Avenue, extending north of Isleworth Avenue, “O’Grady Lane”.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": null,
+          "lenses": [],
+          "text": "The Toronto and East York Community Council will hear from anyone who thinks the naming will affect their property.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "meeting",
+          "lenses": [],
+          "text": "The Community Council will meet on January 6, 2027, to discuss the naming, and people can ask to speak or send comments by noon the day before.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            },
+            {
+              "doc": "n1",
+              "quote": "Please submit your requests to speak and/or comments by 12:00 p.m. the business day before the meeting.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Who proposed the name 'O'Grady Lane' and why?",
+        "Are there any costs or other changes involved in naming the lane?",
+        "How will the naming affect nearby residents or businesses?"
+      ],
+      "notice_excerpt": "To consider a proposal to name a public lane located east of Hammersmith Avenue, extending north of Isleworth Avenue, “O’Grady Lane”.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
+      "facts_only": false
+    },
+    {
+      "id": "notice-8142",
+      "source": "opendata",
+      "notice_id": "8142",
+      "notice_date": "2026-12-18",
+      "title_plain": "Proposal to name a public lane in Toronto",
+      "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane south of Queen Street East, extending between Balsam Avenue and Beech Avenue",
+      "topic": "Transportation",
+      "ward": {
+        "code": "19",
+        "name": "Beaches-East York"
+      },
+      "place": {
+        "label": "Queen Street East & Balsam Avenue Toronto Ontario",
+        "lat": 43.672162637,
+        "lon": -79.289936716,
+        "approx": false
+      },
+      "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8153",
+      "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+      "application_numbers": [],
+      "documents": [
+        {
+          "id": "n1",
+          "type": "notice",
+          "notice_id": "8142",
+          "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane south of Queen Street East, extending between Balsam Avenue and Beech Avenue",
+          "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8153",
+          "snapshot": "snapshots/notice-8142.txt",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "id": "g1",
+          "title": "City of Toronto guidance on speaking and writing to committees (excerpts)",
+          "type": "guidance",
+          "url": "https://www.toronto.ca/legdocs/tmmis/have-your-say.htm",
+          "snapshot": "snapshots/toronto-guidance-excerpts.txt",
+          "retrieved": "2026-11-13"
+        }
+      ],
+      "stages": [
+        {
+          "key": "notice",
+          "body": "staff",
+          "label": "City notice",
+          "date": "2026-12-18",
+          "result": null,
+          "result_claim": null,
+          "can_speak": false
+        },
+        {
+          "key": "meeting",
+          "body": "committee",
+          "label": "Toronto and East York Community Council",
+          "date": "2027-01-06",
+          "result": null,
+          "result_claim": null,
+          "can_speak": true
+        }
+      ],
+      "say": {
+        "deadline": null,
+        "deadline_claim": null,
+        "meeting": "2027-01-06T09:30:00-05:00",
+        "meeting_claim": "r1",
+        "guidance_claim": null,
+        "contact_email": null,
+        "methods": [],
+        "meeting_from": "sentence"
+      },
+      "claims": [
+        {
+          "id": "r1",
+          "section": "say",
+          "stage": "notice",
+          "lenses": [],
+          "text": "The City's notice gives this date for the public meeting.",
+          "drafted_by": "rule",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "verified": true
+        },
+        {
+          "id": "c1",
+          "section": "what",
+          "stage": "notice",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Toronto and East York Community Council will consider naming a public lane south of Queen Street East, between Balsam Avenue and Beech Avenue, 'Wally Floody Lane'.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "To consider a proposal to name a public lane located south of Queen Street East, extending between Balsam Avenue and Beech Avenue, 'Wally Floody Lane'.",
+              "page": null,
+              "verified": false
+            }
+          ],
+          "ai_drafted": true,
+          "verified": false
+        },
+        {
+          "id": "c2",
+          "section": "why",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The Community Council will hear from anyone who claims their lands will be prejudicially affected by the naming.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        },
+        {
+          "id": "c3",
+          "section": "changed",
+          "stage": "meeting",
+          "lenses": [
+            "nearby"
+          ],
+          "text": "The meeting will be held in person and remotely, and the proceedings will be public.",
+          "sources": [
+            {
+              "doc": "n1",
+              "quote": "This meeting of the Toronto and East York Community Council will be held with members participating in person and remotely, and the proceedings will be conducted publicly.",
+              "page": 1,
+              "verified": true
+            }
+          ],
+          "ai_drafted": true,
+          "verified": true
+        }
+      ],
+      "votes": [],
+      "heard": [],
+      "heard_note": "",
+      "unknowns": [
+        "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+        "Why the lane is proposed to be named 'Wally Floody Lane'",
+        "Who proposed the name 'Wally Floody Lane'",
+        "What criteria were used to select this name"
+      ],
+      "notice_excerpt": "To consider a proposal to name a public lane located south of Queen Street East, extending between Balsam Avenue and Beech Avenue, “Wally Floody Lane”.",
+      "updates": [
+        {
+          "date": "2026-12-19",
+          "notes": [
+            "Added from the City's public notices (Open Data).",
+            "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+          ]
+        }
+      ],
+      "ai_drafted_on": "2026-12-19",
       "facts_only": false
     }
   ]

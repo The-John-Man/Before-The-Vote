@@ -1,0 +1,114 @@
+{
+  "id": "notice-8126",
+  "source": "opendata",
+  "notice_id": "8126",
+  "notice_date": "2026-12-18",
+  "title_plain": "Proposed 75-storey building with retail and housing",
+  "title_official": "Notice of Application - Under the Planning Act - 55 Isabella Street",
+  "topic": "Planning",
+  "ward": {
+    "code": "13",
+    "name": "Toronto Centre"
+  },
+  "place": {
+    "label": "55 Isabella Street",
+    "lat": 43.667777746,
+    "lon": -79.383098557,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8137",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+  "application_numbers": [
+    "26 271234 STE 13 OZ"
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8126",
+      "title": "Notice of Application - Under the Planning Act - 55 Isabella Street",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8137",
+      "snapshot": "snapshots/notice-8126.txt",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-18",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby",
+        "rent"
+      ],
+      "text": "The City has received an application to build a 75-storey mixed-use building with retail, office space, and 843 dwelling units, including replacing 83 existing rental units.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "permit a 75-storey mixed-use building"
+        },
+        {
+          "doc": "n1",
+          "quote": "including the replacement of 83 existing rental dwelling units"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The application proposes changes to zoning and the Official Plan to allow the building.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "which include Official Plan amendment, proposed Draft Plan of Subdivision"
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "When the project might start or finish",
+    "How the new rental units will compare to the existing ones",
+    "How the building will affect nearby traffic or parking"
+  ],
+  "notice_excerpt": "The application proposes to permit a 75-storey mixed-use building (250.5 metres including mechanical penthouse) containing 92 square metres of ground floor retail space, 1,064 square metres of office space, and 843 dwelling units, including the replacement of 83 existing rental dwelling units.",
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 2 of 2 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-19"
+}

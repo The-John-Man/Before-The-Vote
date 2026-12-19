@@ -4,7 +4,7 @@ PRODID:-//Before the Vote//CIVIC Hack 2026//EN
 X-WR-CALNAME:Before the Vote: dates to have your say
 BEGIN:VEVENT
 UID:notice-8102@before-the-vote
-DTSTAMP:20261217T011923Z
+DTSTAMP:20261219T145932Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Public meeting on rental building demolition and replacement
@@ -12,7 +12,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8103@before-the-vote
-DTSTAMP:20261217T011923Z
+DTSTAMP:20261219T145932Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Changes to rental housing demolition at 680 and 688 Sheppard East
@@ -20,7 +20,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8104@before-the-vote
-DTSTAMP:20261217T011923Z
+DTSTAMP:20261219T145932Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Public meeting for West Mall development proposal
@@ -28,7 +28,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8105@before-the-vote
-DTSTAMP:20261217T011923Z
+DTSTAMP:20261219T145932Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Public meeting on Sheppard Ave towers proposal
@@ -36,7 +36,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8106@before-the-vote
-DTSTAMP:20261217T011923Z
+DTSTAMP:20261219T145932Z
 DTSTART:20270105T160000Z
 DTEND:20270105T170000Z
 SUMMARY:Deadline to comment: Meeting about rental building demolition and new housing
@@ -44,7 +44,7 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8107@before-the-vote
-DTSTAMP:20261217T011923Z
+DTSTAMP:20261219T145932Z
 DTSTART:20270105T160000Z
 DTEND:20270105T170000Z
 SUMMARY:Deadline to comment: Public meeting on self-storage zoning change
@@ -52,10 +52,106 @@ DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpa
 END:VEVENT
 BEGIN:VEVENT
 UID:notice-8120@before-the-vote
-DTSTAMP:20261217T011923Z
+DTSTAMP:20261219T145932Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Deadline to comment: Public meeting for 35-storey tower proposal at 32 Richview Road
 DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8115
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8128@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline to comment: Plans to remove height limit for housing on Wellington Street
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8139
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8129@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline to comment: Proposal to remove holding symbol for 42-storey building
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8140
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8133@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Meeting day (no written deadline posted\, comment before this day): City to consider naming a new private street
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8144
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8134@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Meeting day (no written deadline posted\, comment before this day): City considers naming a lane after Wayne Komer
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8145
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8135@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Meeting day (no written deadline posted\, comment before this day): Proposal to name a public lane in Toronto
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8146
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8136@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Meeting day (no written deadline posted\, comment before this day): Proposal to name a lane after Mike Muraca
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8147
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8137@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Meeting day (no written deadline posted\, comment before this day): City considers naming a lane after the Muraca family
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8148
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8138@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Meeting day (no written deadline posted\, comment before this day): City considers naming a lane after the Feraday family
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8149
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8139@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Meeting day (no written deadline posted\, comment before this day): Proposal to name a lane after Carlos Ventin
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8150
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8140@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Meeting day (no written deadline posted\, comment before this day): Proposal to name a public lane in Toronto
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8151
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8141@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Meeting day (no written deadline posted\, comment before this day): City may name a lane after O'Grady
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8152
+END:VEVENT
+BEGIN:VEVENT
+UID:notice-8142@before-the-vote
+DTSTAMP:20261219T145932Z
+DTSTART:20270106T133000Z
+DTEND:20270106T143000Z
+SUMMARY:Meeting day (no written deadline posted\, comment before this day): Proposal to name a public lane in Toronto
+DESCRIPTION:Official record: https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8153
 END:VEVENT
 END:VCALENDAR

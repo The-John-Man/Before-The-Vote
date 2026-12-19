@@ -1,0 +1,135 @@
+{
+  "id": "notice-8129",
+  "source": "opendata",
+  "notice_id": "8129",
+  "notice_date": "2026-12-18",
+  "title_plain": "Proposal to remove holding symbol for 42-storey building",
+  "title_official": "Notice of Intention to Remove a Holding Symbol (H) from Zoning By-law 491-2025(OLT) - 1736-1746 Weston Road",
+  "topic": "Planning",
+  "ward": {
+    "code": "05",
+    "name": "York South-Weston"
+  },
+  "place": {
+    "label": "1736 Weston Road",
+    "lat": 43.69789565,
+    "lon": -79.511004574,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8140",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+  "application_numbers": [
+    "26 268020 WET 05 OZ "
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8129",
+      "title": "Notice of Intention to Remove a Holding Symbol (H) from Zoning By-law 491-2025(OLT) - 1736-1746 Weston Road",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8140",
+      "snapshot": "snapshots/notice-8129.txt",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-18",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": "2027-01-04",
+    "deadline_claim": "r1",
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "r1",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this deadline to comment or ask to speak.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Your written comments must be submitted no later than January 4, 2027 , to be considered by the Executive Director, Development Review or their designate, Director, Community Planning, Etobicoke York District."
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The City has received an application to remove a holding symbol (H) to allow a 42-storey mixed-use building with 420 residential units.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application to amend Zoning By-law 491-2025(OLT) to remove the holding symbol (H) to permit a 42-storey mixed-use building containing a total of 420 residential units."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [],
+      "text": "The City collects public comments to make informed decisions on the proposal.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The City collects this information to enable it to make informed decisions on the relevant issue(s)."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [],
+      "text": "A decision on whether to remove the holding symbol (H) will occur no earlier than January 19, 2027.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "A decision by the Executive Director, Development Review or their designate as to whether to remove the holding symbol (H) will occur no earlier than January 19, 2027."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What specific conditions must be met to remove the holding symbol?",
+    "How will the proposed building impact nearby traffic or infrastructure?",
+    "What are the next steps if the holding symbol is removed?"
+  ],
+  "notice_excerpt": "Detailed information about the proposal, including background information and materials may be made available for review by contacting the Planner noted above or by visiting the City of Toronto’s https://www.toronto.ca/city-government/planning-development/application-information-centre .",
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 2 of 3 sentences passed the word-for-word check, 1 held back."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-19"
+}

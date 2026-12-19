@@ -1,0 +1,146 @@
+{
+  "id": "notice-8141",
+  "source": "opendata",
+  "notice_id": "8141",
+  "notice_date": "2026-12-18",
+  "title_plain": "City may name a lane after O'Grady",
+  "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane located east of Hammersmith Avenue, extending north of Isleworth Avenue",
+  "topic": "Transportation",
+  "ward": {
+    "code": "19",
+    "name": "Beaches-East York"
+  },
+  "place": {
+    "label": "Hammersmith Avenue East & Isleworth Avenue North Toronto Ontario",
+    "lat": 43.672186724,
+    "lon": -79.294991082,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8152",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+  "application_numbers": [],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8141",
+      "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of an existing Public Lane located east of Hammersmith Avenue, extending north of Isleworth Avenue",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8152",
+      "snapshot": "snapshots/notice-8141.txt",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-18",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    },
+    {
+      "key": "meeting",
+      "body": "committee",
+      "label": "Toronto and East York Community Council",
+      "date": "2027-01-06",
+      "result": null,
+      "result_claim": null,
+      "can_speak": true
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": "2027-01-06T09:30:00-05:00",
+    "meeting_claim": "r1",
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "r1",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this date for the public meeting.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming."
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The city is considering naming a lane east of Hammersmith Avenue and north of Isleworth Avenue 'O'Grady Lane'.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "To consider a proposal to name a public lane located east of Hammersmith Avenue, extending north of Isleworth Avenue, “O’Grady Lane”."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [],
+      "text": "The Toronto and East York Community Council will hear from anyone who thinks the naming will affect their property.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": "meeting",
+      "lenses": [],
+      "text": "The Community Council will meet on January 6, 2027, to discuss the naming, and people can ask to speak or send comments by noon the day before.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming."
+        },
+        {
+          "doc": "n1",
+          "quote": "Please submit your requests to speak and/or comments by 12:00 p.m. the business day before the meeting."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "Who proposed the name 'O'Grady Lane' and why?",
+    "Are there any costs or other changes involved in naming the lane?",
+    "How will the naming affect nearby residents or businesses?"
+  ],
+  "notice_excerpt": "To consider a proposal to name a public lane located east of Hammersmith Avenue, extending north of Isleworth Avenue, “O’Grady Lane”.",
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-19"
+}

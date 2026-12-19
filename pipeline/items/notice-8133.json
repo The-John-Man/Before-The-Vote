@@ -1,0 +1,150 @@
+{
+  "id": "notice-8133",
+  "source": "opendata",
+  "notice_id": "8133",
+  "notice_date": "2026-12-18",
+  "title_plain": "City to consider naming a new private street",
+  "title_official": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of a Proposed Private Street for a Development at 2400-2440 Dundas Street West",
+  "topic": "Transportation",
+  "ward": {
+    "code": "04",
+    "name": "Parkdale-High Park"
+  },
+  "place": {
+    "label": "2400 Dundas Street West",
+    "lat": 43.6581626,
+    "lon": -79.452420347,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8144",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+  "application_numbers": [],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8133",
+      "title": "Notice of Public Meeting - City of Toronto Act, 2006 Public Notice - Naming of a Proposed Private Street for a Development at 2400-2440 Dundas Street West",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8144",
+      "snapshot": "snapshots/notice-8133.txt",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-18",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    },
+    {
+      "key": "meeting",
+      "body": "committee",
+      "label": "Toronto and East York Community Council",
+      "date": "2027-01-06",
+      "result": null,
+      "result_claim": null,
+      "can_speak": true
+    }
+  ],
+  "say": {
+    "deadline": null,
+    "deadline_claim": null,
+    "meeting": "2027-01-06T09:30:00-05:00",
+    "meeting_claim": "r1",
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "r1",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this date for the public meeting.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards, the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming."
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The city is considering naming a new private street at 2400-2440 Dundas Street West as 'Duwisduwi Way'.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "To consider a proposal to name a proposed private street located 2400-2440 Dundas Street West, “Duwisduwi Way”."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The Toronto and East York Community Council will hear from anyone who thinks the street name will affect their property.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "the Toronto and East York Community Council will hear from or by their counsel, agent or solicitor, any person who claims that his or her lands will be prejudicially affected by the naming and who applies to be heard with respect to the proposed naming."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": "meeting",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The Community Council will meet on January 6, 2027, to discuss the street name, and people can ask to speak or send comments by noon the day before.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "At its meeting to be held in Committee Room 1, Toronto City Hall, 100 Queen Street West on Wednesday, January 6, 2027, at 9:30 a.m. or shortly afterwards"
+        },
+        {
+          "doc": "n1",
+          "quote": "Please submit your requests to speak and/or comments by 12:00 p.m. the business day before the meeting."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "Why the name 'Duwisduwi Way' was chosen",
+    "When the street will be built if the name is approved",
+    "How the name might affect property values or local businesses"
+  ],
+  "notice_excerpt": "To consider a proposal to name a proposed private street located 2400-2440 Dundas Street West, “Duwisduwi Way”.",
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-19"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "notice-8128",
+  "source": "opendata",
+  "notice_id": "8128",
+  "notice_date": "2026-12-18",
+  "title_plain": "Plans to remove height limit for housing on Wellington Street",
+  "title_official": "Notice of Intention to Remove a Holding Symbol (H) from Zoning By-law 1246-2026 - 805 and 805A Wellington Street West and 53 Strachan Avenue",
+  "topic": "Planning",
+  "ward": {
+    "code": "10",
+    "name": "Spadina-Fort York"
+  },
+  "place": {
+    "label": "805 Wellington Street West",
+    "lat": 43.640793833,
+    "lon": -79.410078363,
+    "approx": false
+  },
+  "official_url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8139",
+  "drafted_by": "openrouter deepseek/deepseek-chat (AI), 2026-12-19, every quote checked word for word",
+  "application_numbers": [
+    "26 266149 STE 10 OZ "
+  ],
+  "documents": [
+    {
+      "id": "n1",
+      "type": "notice",
+      "notice_id": "8128",
+      "title": "Notice of Intention to Remove a Holding Symbol (H) from Zoning By-law 1246-2026 - 805 and 805A Wellington Street West and 53 Strachan Avenue",
+      "url": "https://secure.toronto.ca/nm/api/individual/fileSpace.do?f=8139",
+      "snapshot": "snapshots/notice-8128.txt",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "stages": [
+    {
+      "key": "notice",
+      "body": "staff",
+      "label": "City notice",
+      "date": "2026-12-18",
+      "result": null,
+      "result_claim": null,
+      "can_speak": false
+    }
+  ],
+  "say": {
+    "deadline": "2027-01-04",
+    "deadline_claim": "r1",
+    "meeting": null,
+    "meeting_claim": null,
+    "guidance_claim": null,
+    "contact_email": null,
+    "methods": []
+  },
+  "claims": [
+    {
+      "id": "r1",
+      "section": "say",
+      "stage": "notice",
+      "lenses": [],
+      "text": "The City's notice gives this deadline to comment or ask to speak.",
+      "drafted_by": "rule",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Your written comments must be submitted no later than January 4, 2027 , to be considered by the Executive Director, Development Review or their designate, Director, Community Planning, South District."
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "section": "what",
+      "stage": "notice",
+      "lenses": [
+        "nearby",
+        "rent"
+      ],
+      "text": "The city has received an application to remove a height limit (H) to allow an 8-storey building with 81 supportive housing units at 805 and 805A Wellington Street West and 53 Strachan Avenue.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "The application proposes to amend Zoning By-law 1246-2026 to remove the holding symbol (H) to permit a residential building of up to 8-storeys (26.5 metres) in height, containing 81 supportive housing dwelling units and associated office and support service spaces at 805 and 805A Wellington Street West and 53 Strachan Avenue."
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c2",
+      "section": "why",
+      "stage": null,
+      "lenses": [
+        "nearby"
+      ],
+      "text": "The application is to allow supportive housing, which includes both living spaces and support services.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "containing 81 supportive housing dwelling units and associated office and support service spaces"
+        }
+      ],
+      "ai_drafted": true
+    },
+    {
+      "id": "c3",
+      "section": "changed",
+      "stage": "notice",
+      "lenses": [
+        "nearby"
+      ],
+      "text": "Residents can send comments by mail or email to the planner by January 4, 2027, for consideration before a decision is made no earlier than January 19, 2027.",
+      "sources": [
+        {
+          "doc": "n1",
+          "quote": "Your written comments must be submitted no later than January 4, 2027 , to be considered by the Executive Director, Development Review or their designate, Director, Community Planning, South District. A decision by the Executive Director, Development Review or their designate as to whether to remove the holding symbol (H) will occur no earlier than January 19, 2027 ."
+        }
+      ],
+      "ai_drafted": true
+    }
+  ],
+  "votes": [],
+  "heard": [],
+  "heard_note": "",
+  "unknowns": [
+    "This notice is not linked to a Council agenda item number, so later decisions and votes are not added to this page automatically.",
+    "What specific support services will be offered in the building",
+    "How the supportive housing will be managed or operated",
+    "Whether there will be any changes to local infrastructure (like roads or transit) to support the new residents"
+  ],
+  "notice_excerpt": "Detailed information about the proposal, including background information and materials may be made available for review by contacting the Planner noted above or by visiting the City of Toronto’s https://www.toronto.ca/city-government/planning-development/application-information-centre .",
+  "updates": [
+    {
+      "date": "2026-12-19",
+      "notes": [
+        "Added from the City's public notices (Open Data).",
+        "Plain-language explanation drafted by AI: 3 of 3 sentences passed the word-for-word check."
+      ]
+    }
+  ],
+  "ai_drafted_on": "2026-12-19"
+}
